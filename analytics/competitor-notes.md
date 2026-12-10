@@ -1,0 +1,9 @@
+# Competitor Shorts watch log
+Observations from watching other animated car/how-it-works Shorts in the browser (screenshots at several timestamps) plus public counts. Newest first. Counts are public at time of viewing; likes/comments percentages are of views.
+
+## 2026-12-10
+- "How Does a Car Drivetrain Work? | 3D Animation" (Sometip): ~422K views in 2 days, 670 likes (0.16%), 23 comments. Nearly static AI-style image on white, huge two-line question headline ("How does an engine drive the wheels?") from frame 1, big labeled parts with leader lines, only pistons flicker. Lesson: instant, huge question headline + one clear labeled diagram can carry reach; readable at a glance.
+- "What If Your Car Could Change It's Wheelbase?" (Garage Theory): ~31K views, 894 likes (~2.9%), 16 comments. 3D game-style animation of a red coupe; camera changes every ~3-4 s (side view, top-down on a track, transparent X-ray chassis); word-by-word kinetic captions in the centre (white bold, one highlighted word in yellow/red) plus a small subtitle line at the top. Lesson: 'What if' hook, concrete car shown moving, frequent camera angle changes, big 2-3 word captions.
+- "Why do some roads make you drive past your turn just to U-turn?" (CoolCarGuyAnimations): ~17K views, 550 likes (~3.2%), 18 comments. 3D traffic scene, aerial camera, yellow-highlighted question headline, short punchy callouts ("THE GAP NEVER COMES"), small cars moving through an intersection. Lesson: everyday-driving curiosity ('why do roads...') gets high like rates; simple moving scene beats complex labels.
+- Shared patterns: question headline in the first second; burned-in captions both big (centre) and small (top); camera or scene change every ~3-4 s; likes about 2-3% of views for the mid-size ones; comments ~0.05-0.1%.
+- Layout note: YouTube overlays channel/title over the bottom ~20% and buttons on the right.
