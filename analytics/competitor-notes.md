@@ -7,3 +7,22 @@ Observations from watching other animated car/how-it-works Shorts in the browser
 - "Why do some roads make you drive past your turn just to U-turn?" (CoolCarGuyAnimations): ~17K views, 550 likes (~3.2%), 18 comments. 3D traffic scene, aerial camera, yellow-highlighted question headline, short punchy callouts ("THE GAP NEVER COMES"), small cars moving through an intersection. Lesson: everyday-driving curiosity ('why do roads...') gets high like rates; simple moving scene beats complex labels.
 - Shared patterns: question headline in the first second; burned-in captions both big (centre) and small (top); camera or scene change every ~3-4 s; likes about 2-3% of views for the mid-size ones; comments ~0.05-0.1%.
 - Layout note: YouTube overlays channel/title over the bottom ~20% and buttons on the right.
+
+## 2026-12-10 (afternoon session, 2 searches, 1 Short opened)
+Source: YouTube Shorts search results (view counts as shown) plus one opened Short.
+
+Differential how-it-works Shorts, same topic, 9 results: 12M (2 months old), 864K (1 year), 75K, 45K, 14K, 7.6K, 1.1K, 856, 387 views. Reach is extremely uneven for the same topic, so topic alone does not decide it.
+- The 12M-view Short (opened): bright single-colour gradient background, photoreal 3D wheels and axle rods, one simple analogy first (two wheels, a pole on each, a handle) before any gearing. Big white centred caption at the bottom with one phrase at a time, a smaller caption line at the top. Likes about 353K (about 2.9% of views), comments about 1.5K (about 0.012%), 37 remixes. Search-suggestion chip under the title.
+- Many lower-reach results use a dense technical cutaway with many labels and long hashtag lists (#viral #fyp #engineering) in the title.
+
+'What if your car...' curiosity Shorts (animation): 1.4K, 5.2K, 1K, 782, 45, 26, 19 views, with a few 2D meme-style videos in the millions. Titles that moved were survival or danger framed ('Your car is sinking, DON'T open the door', 'Power line on your car. Could you survive it?'). The pure physics 'what if it never stopped accelerating' got 26.
+- Thumbnails and first frames use a huge 2-4 word headline in yellow or white with a dark outline, a quiz layout ('A: DOOR / B: WINDOW'), or a countdown timer.
+
+Lessons to apply (patterns only, no copying):
+1. Start explainers with one everyday analogy before the mechanism (the analogy-first order did best in the sample).
+2. One bold, high-contrast phrase on screen at a time, centred in the safe band, matching the spoken words.
+3. Keep titles short and plain; the biggest differential Short had a one-line question title with an emoji and no hashtag block.
+4. Quiz or choice framing ('A or B?') and a visible countdown are common in the better curiosity Shorts. A comment-bait choice at the end fits our loopable-ending rule.
+5. Danger or survival framing beats pure physics in the 'what if' group.
+
+Not done this session: no frame-by-frame review of more than one Short (the player paused after the first click, so only the first seconds were seen). Sample is small, so treat as hypotheses.
