@@ -1,45 +1,41 @@
 # Channel insights (auto-generated, overwritten each run)
-Updated: 2026-12-10 16:42 UTC | Snapshot #2 (previous: 10:42 UTC, 6 h ago). No 24 h or 72 h age points yet; curves start once videos reach those ages.
-Channel: 13 videos, 2,153 lifetime video views (+693 in 6 h), 10 subscribers. Oldest video is 36 h old.
-Data gaps: Windsor returns no analytics rows (avg view %, subs per video, traffic sources, shares empty; cache ~6 h old, no refresh on this plan). Retention and traffic-source conclusions are not possible yet.
+Updated: 2026-12-10 22:42 UTC | Snapshot #3 (previous 16:42 UTC, 6 h ago). Still no 24 h / 72 h age points (oldest video 41 h, but earlier snapshots only cover the last 12 h).
+Channel: 15 videos, 2,242 lifetime views (+85 on existing videos in 6 h, vs +693 in the prior 6 h), 12 subscribers (+2).
+Data gaps: Windsor analytics rows are cached ~4 h and cover only 12-08 and the 3 oldest videos. Traffic: 12-08 views 123, of which Shorts feed 116 (94%), channel page 4, search 3. Avg view % only for BMW 68% and GTI 62% (both builds, strong retention). No explainer retention data yet.
 
 ## Top 5 by views (age h)
-1. Engine Layouts Explained (93 s, long) 1,129 (12.8)
-2. Manual Transmission Explained 597 (12.3)
-3. BMW 335i Giant Killer Build 188 (35.7)
-4. GTI Giant Killer Build 88 (36.1)
-5. Automatic Transmission Explained 82 (12.2)
+1. Engine Layouts Explained (93 s, long) 1,142 (18.8)
+2. Manual Transmission Explained 616 (18.3)
+3. BMW 335i Giant Killer Build 203 (41.7)
+4. GTI Giant Killer Build 90 (42.1)
+5. Automatic Transmission Explained 85 (18.2)
 
 ## Top 5 by views/day (lifetime average)
-1. Engine Layouts Explained ~2,120
-2. Manual Transmission Explained ~1,170
-3. Automatic Transmission Explained ~160
-4. BMW 335i Build ~126
-5. GTI Build ~58
+1. Engine Layouts ~1,460  2. Manual Transmission ~810  3. Auto Transmission ~112  4. BMW 335i ~117  5. GTI ~51
 
 ## Growth velocity (last 6 h)
-Engine Layouts +502 (still accelerating, 84/h), Manual Transmission +141 (24/h, slowing vs ~73/h in its first 6 h), BMW +17, Auto Trans +7, GTI +7, all others 0-9. Engine Layouts and Manual Transmission produced 93% of the new views.
+Engine Layouts +13 (was +502 in prior 6 h), Manual Trans +19 (was +141), BMW +15, Turbo-in-30s +14, Auto Trans +3, rest 0-3. The early burst (first ~12 h) died almost completely: the two hits took off within hours of upload and have flatlined. Treat the first 12 h as the whole story for now; watch whether 24 h/72 h shows a second wave.
+New: CVT Short (4 h old) 2 views; Flat-Six long-form, 6:07 (1 h old) 2 views. Too young to judge.
 
-## Comparisons (all n tiny; hints only)
-- Format: 12 shorts vs 1 long (n=1, no comparison possible).
-- Kind: "X Explained" (n=3 titled so): median 597 views vs builds (n=4) median ~48. But explainers were published ~24 h after builds and the three vary 82 to 1,129, so the spread within the group is larger than the gap to others. Confidence: low-medium.
-- Builds: BMW 188 / GTI 88 vs Audi S3 6 / WRX STI 8 at the same ~36 h. Same format, so the split likely reflects car/topic or a one-off push. Cause unknown; noise level.
-- #shorts-tagged "how/why/N things/mod advice" (n=7, 10-12 h old): 3-20 views each, median 9. Too young and below ~100 views: no conclusion. Note none of the untagged-style titles are in this group, so tag vs title style is confounded.
-- Length: 93 s long and 60 s short lead; sub-45 s shorts (n=3) all under 21 views. Weak hint only.
-- Hour published: all 04:00-06:30 UTC, no variation, no signal.
-- Likes/views: explainers 2.7-4.9%, builds 2.1-4.5% on the 4 videos with >80 views; small-view videos have meaningless ratios. Comments: 7 total.
-- Subs per 1,000 views, traffic sources: no data.
-- Jumps: Engine Layouts and Manual Transmission took off within hours. Common: plain "X Explained" title, broad topic (how common car parts work), 60-93 s, published ~04:00-04:30 UTC, no #shorts tag.
+## Comparisons (all n tiny; mostly noise)
+- Format: 14 shorts vs 2 long (one 93 s, one new 6 min). n=1 mature long, no conclusion. The 93 s "long" is the top video.
+- Kind: explainers (n=7) have both hits but also five videos under 40 views; median ~34 and spread 2-1,142. Builds (n=4): 203, 90, 9, 7. Mod-advice/listicle (n=3): 8-15 views. Gap between kinds is not larger than spread inside kinds. Confidence low.
+- Title style: plain "X Explained" (n=3) 85-1,142 vs "#shorts" titled (n=8) 2-34, median 9. Confounded with upload time and topic; every #shorts video is under 18 h old. Suggestive, not proven.
+- Builds: BMW and GTI have 62-68% average view percentage (only retention data we have). Audi and WRX (7-9 views) are likely ranking/topic differences rather than quality.
+- Length: no pattern among shorts (34-60 s) beyond the two hits being 60 s and 93 s. Weak.
+- Hour published: all 04:00-06:30 UTC except CVT (18:31) and Flat-Six (21:54); no signal yet.
+- Likes/views: 2.6-4.5% on videos with 80+ views. Comments/views ~0.2-1%. Subs per 1,000 views: ~5 channel-wide (12 subs on ~2,242 views); no per-video data.
+- Traffic: ~94% Shorts feed on the one day of data; search is negligible.
 
 ## Do more of
-- Broad "X Explained" mechanics videos (confidence low-medium): CVT, boxer engines, differentials, from requests.md.
-- Giant Killer builds only for very well-known cars; recheck at 72 h.
+- Broad "How X works / X Explained" mechanics videos on well-known parts (confidence low-medium, n=7).
+- Giant Killer builds only for very familiar cars (GTI/BMW retained viewers well).
 
 ## Stop or change (provisional)
-- Do not drop the #shorts mod-advice/listicle series yet (<12 h old). Judge at 72 h.
-- Try not stacking 7 uploads within 90 minutes; it is hard to tell which one works.
+- Do not cut the #shorts series yet, but it has underperformed in the first 18 h; compare at 72 h.
+- Avoid 5+ uploads in a 90 minute window: it splits Shorts-feed distribution and blurs the results.
 
 ## Next video suggestions
-1. "CVT Transmission Explained" (60 s explainer; belt-and-cones visual in first 2 s).
-2. "Boxer Engines Explained" (60-90 s; mirror Engine Layouts format, test length up to 90 s).
-3. Retest one mod-advice short with an "Explained" title, e.g. "Turbo vs Supercharger Explained" (45-55 s), to separate title style from topic.
+1. "Limited Slip Differential Explained" (55-60 s, plain title, show the gears turning in the first 2 s).
+2. "What If a Car Had No Differential?" (45-55 s, what-if hook, tests title pattern against the plain "Explained").
+3. "ABS Explained" (60 s, explainer, no #shorts suffix, upload 04:00-05:00 UTC like the hits).
