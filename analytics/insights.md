@@ -14,7 +14,7 @@ Early curve reference (views at ~7 h): Engine ~627, Manual ~456 (6 h), LSD 60, A
 Hits share: plain "X Explained", no #shorts, first slot (03:55-04:27 UTC), 60-93 s, broad system topic. Auto Trans matched all of it and got only 98, so topic and hook matter too.
 
 ## Comparisons (views at ~24-42 h; small n, hints only)
-- Format: short n=17 median 18-35, long n=3 (Flat-Six 39 at 25 h, 6 min; Hybrid too young; the 93 s Engine video is counted as short? no: 93 s = long, 1,181). Conclusion: none. The only big winner is a 93 s long, the 6 min longs are slow. Noise.
+- Format: short (<61 s) n=17 median ~35; long n=3 (Engine 93 s: 1,181; Flat-Six 6 min: 39 at 25 h; Hybrid 6 min too young). No conclusion: the one big long is a 93 s, the 6 min long is slow. Noise.
 - Kind: explainer n=11 (range 3-1,181, two hits), build n=4 median 54, mod-advice n=3 median 54, listicle n=1. Spread inside kinds dwarfs gaps between them: noise.
 - Title: plain "Explained" n=3 median 675 vs "How/Why ... #shorts" n=7 median 35 (55, 35, 60, 14, 12, 39, 3) vs other #shorts n=4 median 19. With #shorts n=12 median 28, without n=8 median 98 (builds included). Biggest gap seen, but confounded with upload order and topic. Medium-low confidence.
 - Length (Shorts): <=40 s n=9 median 14; 41-60 s n=8 median 54. Longer Shorts do better in both runs; n small, rising confidence only slightly.
