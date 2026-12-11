@@ -1,15 +1,15 @@
 # Channel insights (auto-generated, overwritten each run)
-Updated: 2026-12-11 10:42 UTC | Snapshot #5 (previous 04:42 UTC, 6 h ago; file starts 12-10 10:42, 24 h of history). No 72 h points yet.
-Channel: 17 videos, 2,500 lifetime views (+94 in 6 h, vs +164 the 6 h before), 12 subscribers (+0). Windsor channel-level views lag; use per-video sums.
+Updated: 2026-12-11 16:42 UTC | Snapshot #6 (previous 10:42 UTC, 6 h ago; 30 h of history). 72 h points exist for no video yet (oldest builds are 60 h).
+Channel: 18 videos, 2,571 lifetime views (+71 in 6 h incl. 8 on the new LSD Short, vs +94 the 6 h before), 12 subscribers (+0). Windsor channel-level views lag; use per-video sums.
 Data gaps: analytics rows (cached) cover only 12-08 and 3 builds. Traffic 12-08: Shorts feed 94%, channel page 3%, search 2%. Avg view %: BMW 68%, GTI 62%, no explainer data. 0 subs gained per video, ~5 subs per 1,000 views channel-wide. The cache cannot be refreshed on this Windsor plan.
 
 ## Top 5 by views (age h)
-1. Engine Layouts Explained (93 s) 1,172 (31)  2. Manual Transmission Explained 656 (30)  3. BMW 335i Giant Killer 217 (54)  4. GTI Giant Killer 98 (54)  5. Automatic Transmission Explained 92 (30)
+1. Engine Layouts Explained (93 s) 1,179 (37)  2. Manual Transmission Explained 665 (36)  3. BMW 335i Giant Killer 218 (60)  4. GTI Giant Killer 98 (60)  5. Automatic Transmission Explained 94 (36)
 ## Top 5 by views/day
-1. Engine Layouts 907  2. Manual Trans 524  3. BMW 335i 97  4. Auto Trans 74  5. GTI 44. (Tune/Downpipe Short: 50 views at 9 h, +16 in 6 h, best of the young ones; too young to rank.)
+1. Engine Layouts 765  2. Manual Trans 443  3. Tune/Downpipe Short 107 (15 h old, 67 views, best of the young ones)  4. BMW 335i 87  5. Auto Trans 63. (New LSD Short, 1 h old, 8 views: too young.)
 
 ## Growth velocity and age curves
-Last 6 h: Manual +29, Tune/Downpipe +16, Flat-Six long +11, Accord +6, Exhaust +7, Engine +5, BMW +5, rest 0-3. Both hits are finished by ~12 h: Engine 627 at 7 h, 1,129 at 13 h, 1,172 at 31 h; Manual 456 / 597 / 656 at 6 / 12 / 30 h. Auto Trans had 75 at 6 h and only 92 at 30 h. Mid-tier Shorts keep adding slowly (Accord 7, 12, 32, 38 at 4, 10, 22, 28 h). Pattern: the Shorts feed decides in the first 6-12 h, and there has been no second wave yet (0 of 17).
+Last 6 h: Tune/Downpipe +17, CVT +10, Manual +9, Turbo +8, LSD +8 (new), Engine +7, Accord +4, rest 0-2. No video took off; the two hits are now adding under 10 views per 6 h. Both hits are finished by ~12 h: Engine 627 at 7 h, 1,129 at 13 h, 1,172 at 31 h; Manual 456 / 597 / 656 at 6 / 12 / 30 h. Auto Trans had 75 at 6 h and only 92 at 30 h. Mid-tier Shorts keep adding slowly (Accord 7, 12, 32, 38 at 4, 10, 22, 28 h). Pattern: the Shorts feed decides in the first 6-12 h, and there has been no second wave yet (0 of 17).
 Hits shared: plain "X Explained" title, no #shorts, first in the batch (03:55-04:27 UTC), 60-93 s, broad system topic. Auto Trans matched all of that and got only 92, so topic and hook matter, not just format.
 
 ## Comparisons (views at ~24-30 h; n small, hints only)
