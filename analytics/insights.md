@@ -1,39 +1,42 @@
 # Channel insights (auto-generated, overwritten each run)
-Updated: 2026-12-12 10:42 UTC | Snapshot #9 (previous 12-12 04:42; 9 snapshots, ~60 h history; oldest videos 78 h old).
-Channel: 24 videos (20 Shorts, 4 long), 3,089 lifetime views (+229 in 6 h: +47 from the new CO Short, +182 on older videos; was +167 the run before). 12 subscribers (+0 since last run; all 8 gained on 12-09). Likes/views ~3%, comments/views ~0.1%. Windsor analytics are cached (only 12-08/12-09 days, 13 videos); per-video counters are the live numbers.
-Traffic (30 d, mostly 12-09): Shorts feed 88% (1,062 of 1,183), search 4%, channel page 4%, other YouTube pages 2%, subscribers 0%. Subs ~7 per 1,000 views, almost all from 12-09 (Manual 4, Engine 1, Turbo 1).
-Avg view %: Engine Layouts 66%, Auto Trans 51%, Manual 49%, GTI 53%, WRX 52%, Audi 46%, BMW 168% (loops). Values of 75-108% on Shorts with <10 views are noise.
+Updated: 2026-12-12 16:42 UTC | Snapshot #10 (previous 12-12 10:42; 10 snapshots, ~66 h history; oldest videos 84 h old).
+Channel: 25 videos (21 Shorts <61 s, 4 long), 3,329 lifetime views (+240 in 6 h; run before +229). 12 subscribers (+0 since last run; all 8 gained on 12-09). Likes/views ~3%, comments/views ~0.1%.
+Windsor analytics are cached (only 12-08/12-09 days, 13 videos, no refresh on this plan); per-video counters are live. Use analytics only as hints.
+Traffic (30 d, cached, mostly 12-09): Shorts feed 90% (1,062 of 1,183), search 4%, channel page 4%, other pages 2%, subscribers <1%. Subs ~7 per 1,000 views, almost all 12-09 (Manual 4, Engine 1, Turbo 1).
+Avg view %: Engine Layouts 66%, GTI 53%, WRX 52%, Auto 51%, Manual 49%, Audi 46%, BMW 168% (loops). >75% on videos with <10 views is noise.
 
 ## Top 5 by views (age h)
-1. Engine Layouts Explained (93 s) 1,277 (55)  2. Manual Transmission Explained 691 (54)  3. BMW 335i Giant Killer 222 (78)  4. Auto Trans Explained 103 (54)  5. Tune/Downpipe Cost 102 (33)
+1. Engine Layouts Explained (93 s) 1,277 (61)  2. Manual Transmission Explained 693 (60)  3. BMW 335i Build 223 (84)  4. LSD / One Wheel on Ice 120 (25)  5. Flat-Six Boxer (6 min) 114 (43)
 ## Top 5 by views/day
-1. Engine Layouts 560  2. Manual 306  3. CO/Exhaust Short 219 (5 h, 47 views)  4. No-Differential Short 162 (9 h, 61)  5. LSD Short 119 (19 h, 95)
+1. Clutch Short 2,183 (1 h old, 103 views: take-off in progress)  2. Engine 504  3. Manual 276  4. CO Short 144 (11 h)  5. No-Differential 127 (15 h)
 
 ## Growth velocity and age curves
-Last 6 h: Flat-Six long +23, No-Diff +13, LSD +9, Tune +9, Hybrid long +9, Traction Ctrl +8, Accord +5. Engine +93 (hit still moving, +105 in 24 h); Manual +3 (+35/24 h). No new take-off; the two hits are fading to ~10-35 views/day.
-Early curves (views at ~5-9 h): CO Short 47 (5 h), No-Diff 61 (9 h), LSD 60 (7 h), Tune 34 (3 h); the two hits had 450-630 at 6 h. Weak Shorts sit at 2-8 at 6 h and 10-30 at 24 h. Tune/Downpipe is the best slow-burner (+52 in 24 h at age 33 h, 102 total).
-72 h points exist only for 4 oldest builds (222 / 98 / 11 / 10).
+Last 6 h: Clutch +103 (new), Flat-Six long +35, LSD +25, CO +20, No-Diff +19, Hybrid long +11, Tune +7. Engine +0 and Manual +2: the two hits have stopped (Engine 1,167 at 25 h, 1,277 at 61 h).
+Age curves (views at ~6 h / 24 h / 72 h): Engine 627/1,167/1,277; Manual 456/627/693; LSD 60/120/-; CO 47/-/-; No-Diff 48 (3 h)/80 (15 h); Tune 34 (3 h)/76 (21 h)/109; BMW -/171 (30 h)/222. Weak Shorts: 2-8 at 6 h, 10-40 at 24 h, 12-24 at 60 h. Pattern: nearly everything is decided in the first 24 h, then growth ~0-2/day.
+Take-offs: Engine and Manual (plain "X Explained", 03-04 UTC) and now Clutch (broad drivetrain explainer, 100 views in first hour, pairs with Manual). Common: broad, universal system, plain title, 40-93 s, visual of moving parts. Clutch at 1 h is promising only; recheck next run.
 
-## Comparisons (n small, hints only)
-- Format: Shorts (n=20) median ~21 views; long (n=4): Engine-like 93 s counted long 1,277, 6 min videos 79 / 13 / 2 and too young (<40 h). No conclusion on 6 min.
-- Kind: build n=4 median 54 (10, 11, 98, 222); explainer n~10 spread 12-1,277; mod-advice n=4 median ~45; listicle n=1 (24). Within-kind spread exceeds gaps: noise. Hits are both plain explainers.
-- Title: plain "X Explained" n=3 (1,277 / 691 / 103) clearly ahead of "How/Why ... #shorts" n=8 median ~25 and What-if n=1 (61 at 9 h). Only pattern with a gap beyond spread, still n=3: medium-low confidence.
-- Question/safety hook "Can Your ...?" n=1 (47 at 5 h): promising, no conclusion.
-- #shorts suffix: present median ~18 vs absent ~98; confounded with upload order and topic. Low confidence.
-- Length: <=40 s median ~18 vs 41-60 s ~70. Low-medium.
-- Publish hour: 03-06 UTC cluster holds both hits and the weakest; other slots n<=3. Noise.
-- Car featured: BMW 222, GTI 98 vs Audi 10, WRX 11: familiar names better, n=4, low.
+## Comparisons (small n, hints only)
+- Format: Shorts n=21 median ~24 views; long n=4 (Engine 93 s counted long): 6-min videos 114 / 24 / 5 at 13-43 h, below Shorts per hour except the Flat-Six. No conclusion on 6 min yet (judge at 72 h).
+- Kind: build n=4 median 54 (11, 12, 98, 223); explainer n~14 range 12-1,277; mod-advice n=3 (19, 72, 109); listicle n=1 (24). Spread inside kinds exceeds gaps: noise, except explainers produce all 3 top hits.
+- Title: plain "X Explained" n=4 (1,277 / 693 / 103 / Clutch 103 at 1 h) vs "How/Why ... #shorts" n=9 median ~24 and What-if n=1 (80). Biggest gap, medium-low confidence (n=4).
+- Hooks "Can Your...?" CO 67 and "What If" 80 both OK at 11-15 h: promising, n=1 each. Cost hook (Tune 109): n=1.
+- #shorts suffix: with median ~24 vs without ~103 (n=7); confounded by topic. Low confidence.
+- Length: <=40 s median ~24 vs 41-60 s ~72. Low-medium.
+- Publish hour: 03-05 UTC holds both hits and the weakest; other hours n<=4. Noise.
+- Car featured: BMW 223, GTI 98 vs Audi 12, WRX 11: familiar names, n=4, low.
+- Ice/grip cluster (LSD 120, No-Diff 80, Snow Tires 22, Traction 16, ABS 18): only the diff videos did well; mixed.
 
 ## Do more of
-- Broad "<System> Explained" at 60-93 s, plain title. Medium-low (3 videos).
-- Ice/grip and safety hooks (LSD, No-Diff, CO Short all started fast). Low, n=3.
-- Cost/price hooks on mainstream cars (Tune 102, Accord 70). Low.
+- Broad "<System> Explained", plain title, 59-93 s (Engine, Manual, Clutch). Medium-low.
+- Drivetrain/mechanical systems with visible moving parts (differential, clutch, gearbox pairs). Low.
+- Danger/"What if" hooks on universal systems (CO, No-Diff). Low.
 ## Stop or change
-- Pause niche-car build Shorts (Audi S3 10, WRX 11 at 77 h).
-- Avoid batches of 5+ uploads in a day (upload cap about 10 per 24 h).
-- Judge 6 min longs at 72 h; so far they trail Shorts in views per hour.
+- Pause niche-car build Shorts (Audi 12, WRX 11 at 83 h); only BMW/GTI got traction.
+- Narrow how-it-works Shorts with "#shorts" in the title (Supercharger 12, Hybrid 24, ABS 18).
+- Do not stack 5+ uploads a day; watch the upload cap.
+- Judge 6 min longs at 72 h before making more.
 
 ## Next video suggestions
-1. "AWD vs RWD vs FWD Explained" (60-80 s, plain title, open on a car sliding on ice).
-2. "Can Your Car Catch Fire From ...?" / safety hook Short, 33-40 s, question title without #shorts, to retest the CO format.
-3. "Turbo vs Supercharger Explained" (59-60 s, plain title, side-by-side visual vs the 58-view Turbo Short).
+1. "Differential Explained" or "Transmission Types Explained" (CVT/DCT/auto/manual, 60-90 s, plain title without #shorts, open on moving gears).
+2. "What Happens When Your Engine Overheats?" (35-45 s, danger "what happens" hook, per requests.md, no #shorts).
+3. "Turbo vs Supercharger Explained" (59 s, side-by-side visual) or "AWD vs RWD vs FWD Explained" (60-80 s, start on a sliding car).
