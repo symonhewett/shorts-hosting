@@ -1,6 +1,6 @@
 # Channel insights (auto-generated, overwritten each run)
 Updated: 2026-12-13 10:42 UTC | Snapshot #13 (previous 12-13 04:42; history ~4.3 days, oldest video 102 h).
-Channel: 31 videos (24 Shorts <61 s incl. Engine Layouts 93 s counted long = 7 long), 3,969 lifetime views (+135 vs 6 h ago, +880 vs 24 h ago), 13 subscribers (+0). Likes/views ~2.6%, comments/views ~0.2% (8 comments).
+Channel: 31 videos (24 Shorts under 61 s, 7 long incl. Engine Layouts 93 s), 3,969 lifetime views (+135 vs 6 h ago, +880 vs 24 h ago), 13 subscribers (+0). Likes/views ~2.6%, comments/views ~0.2% (8 comments).
 Per-video analytics (retention, subs) are cached ~6 h and cover 17 videos (to 12-10); counters are live. Treat analytics as hints.
 Traffic (12-08..12-10, latest rows): Shorts feed 80% (2,088 of 2,512), search 7%, channel page 6%, other pages 3%, subscribers <1%, related <1%. Subs ~5 per 1,000 views; 9 of 13 from Engine Layouts (4) and Manual (5). Avg view % >100 = looping on tiny samples (noise).
 
