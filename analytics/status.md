@@ -1,9 +1,10 @@
 # Watchdog status
-Updated: 2026-12-14 16:55 UTC (08:55 PT)
+Checked: 2026-12-14 20:55 UTC (12:55 PT)
 
-1. Scheduled tasks: PASS. All enabled tasks last_run SUCCEEDED, none suspended or ended unexpectedly (Shorts 15:23Z, long-form 02:51Z, comments 15:17Z, optimizer 11:37Z, snapshots 16:41Z, trend scout 10:11Z). Crons unchanged (Shorts 7,10,15,17,21 PT; long 12:47, 18:47 PT).
-2. Uploads: PASS. 7 uploads in last 24h (every due slot published, 10-75 min after start); no failed upload_video since 2026-12-11 04:10Z. Known: thumbnail updates refused (channel not verified).
-3. Speko credit: PASS. $3.30 (above $2.00; about 1.5-2 days at current burn, will need a top-up soon).
-4. Channel signals: PASS. All 39 videos public; comment replies current (1 comment, replied); no new video at zero views after 24h.
-5. Repo: PASS. No leftover MP4; requests.md updated today.
-5b. Pending proposals: 5 (P-20261211-1, -2, -3, P-20261214-1, -2). FAIL.
+1. Scheduled tasks: PASS. Shorts, long-form, comments, snapshots, trend scout, optimizer, watchdog all enabled; last runs succeeded or running now; no suspensions. Old one-shot reminder tasks ended as designed (competitor-watch chain not rescheduled after Dec 13).
+2. Expected uploads: PASS. All 5 Shorts slots and both long-form slots in the last 24 h published (7 uploads). No upload_video failures since Dec 11 04:10Z (cap). Only failures: update_video_thumbnail (channel not verified), known.
+3. Speko credit: PASS. $3.29 (threshold $2.00); observed burn about $0.5/day since Dec 11, so about 3-4 days to the $1.50 long-form floor, sooner at $1.5-2/day.
+4. Channel signals: PASS. All videos public; no unanswered comments older than 6 h; newest videos have views (newest, 2 h old, has 0 so far); titles look fine.
+5. Repo: PASS. No MP4s in root; requests.md changed today.
+5b. Pending proposals: 5 PENDING (P-20261211-1, -2, -3, P-20261214-1, -2).
+Overall: ROADBLOCK (owner approvals pending).
