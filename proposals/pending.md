@@ -34,3 +34,23 @@
 - Hypothesis: the suffix wastes title space and is not needed for Shorts classification.
 - Metric: views at 24 h and 72 h of plain-title Shorts vs #shorts-title Shorts.
 - Baseline (Dec 11, ~24-30 h old): no #shorts n=8 median 95 views vs #shorts n=9 median 18 (confounded with upload order and topic).
+
+## P-20261214-1 | PENDING | Car Long-form: make and upload 1 video (trig_01FJNmEXwyaYXbZP7Jb1Kiib)
+- Date: 2026-12-14
+- Why it could not be applied: update_trigger refused: "a call that creates, changes or deletes a scheduled task needs the user's approval".
+- Change type: cadence (quality over volume, g2: drop the weakest slot)
+- EXACT change: old cron `CRON_TZ=America/Los_Angeles 47 12,18 * * *` -> new cron `CRON_TZ=America/Los_Angeles 47 18 * * *` (keep the 18:47 PT slot, which publishes about 03:50Z, inside the better 00-05 UTC window). Also update the Shorts-side text 'plus 2 long-form videos' only if the owner wants consistency; not required.
+- Hypothesis: long-forms trail Shorts per video and cost 10-20x more voice credit plus about 80 min of render; one stronger long-form a day gives more research/animation time per video and frees about $0.4/day.
+- Metric: median views at 72 h of long-forms vs the current median (~35); Speko burn per day; Shorts views unaffected.
+- Baseline (72 h-ish): Flat-Six 189, Cylinders 65, Hybrid 35, Check Engine 10, 5 Cheap Mods 9, EV 10 (14 h), 4-Stroke 3 (13 h). Speko $3.31.
+
+## P-20261214-2 | PENDING | Car Long-form: make and upload 1 video (trig_01FJNmEXwyaYXbZP7Jb1Kiib)
+- Date: 2026-12-14
+- Why it could not be applied: update_trigger refused (same approval error as above).
+- Change type: edit prompt
+- EXACT change:
+  - FIND: `Then try update_video_thumbnail with the thumbnail's raw.githubusercontent URL (it needs a verified channel; if refused, skip it and say so).`
+  - REPLACE WITH: `Do NOT call update_video_thumbnail: YouTube has refused every custom thumbnail (7 refusals Dec 10-14, channel not verified) and each attempt wastes quota and run time. Skip it, and also skip making the thumbnail image (step 6) and its self-review item (10), until a report or the optimizer says the channel is verified.`
+- Hypothesis: removes wasted calls and render time with no loss (no thumbnail has ever been accepted).
+- Metric: zero update_video_thumbnail failures in get_action_history; long-form run time.
+- Baseline: 7 refused thumbnail updates Dec 10-14 (plus 3 earlier malformed-param failures).

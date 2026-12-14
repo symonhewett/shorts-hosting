@@ -30,3 +30,10 @@ Format: date | change | hypothesis | metric | baseline
 - Sunday outside research: one search on Shorts algorithm returned only marketing blogs (vidIQ, dev.to, etc.); no independent evidence, nothing adopted.
 - Baselines 11:45Z: 31 videos, ~3,970 views; Speko $3.71 (about $0.35/day real spend, roughly 10 days).
 - Proposals P-20261211-1/-2/-3 still PENDING; none added (no new refused change this run; update_trigger not attempted since three consecutive refusals).
+
+## 2026-12-14
+- PROPOSED, NOT APPLIED (update_trigger refused again, needs live approval): P-20261214-1 (long-form cadence 2/day -> 1/day, keep 18:47 PT), P-20261214-2 (long-form: stop attempting thumbnails). Hypothesis: long-forms are the weakest, costliest slot; thumbnails never accepted. Metric: long-form median 72 h views (baseline ~35); thumbnail failures (baseline 7). P-20261211-1/-2/-3 still PENDING.
+- No other change: requests.md queue already has 42 open items (no topics added); no retitles (retitling moved nothing on Dec 12-13); Monday so no outside research.
+- Evidence 11:40Z: 38 videos, 4,692 views at snapshot; uploads 7/7 in last 24 h (5 Shorts, 2 long), no refused uploads since Dec 11 04:10Z. Speko $3.31 (flat vs 08:53Z, about $0.36/day, ~9 days).
+- QUALITY CHECK (g2): latest Shorts (last 12 h): Differential 9, Turbo vs Supercharger 29, Power Steering 4, Suspension 14, Disc Brakes 83 vs earlier hits (Airbag 444, Clutch 435). Generic 'X Explained' follow-ups after hits are not repeating the hit level (still <24 h old, judge at 24 h). Topic variety fine (diff, turbo, steering, suspension, brakes); but five drivetrain/mechanical 'X Explained #shorts' in a row share one layout/title pattern. Idea to test next: curiosity 'Can X ...?'/'What if' danger hooks (Airbag 444, CO 98, No-Diff 144) vs plain 'X Explained' (median ~14 for the last 4), one variable at a time.
+- Thumbnails: 7 refusals (channel not verified); owner action: verify the channel at youtube.com/verify.
