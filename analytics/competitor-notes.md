@@ -26,3 +26,9 @@ Lessons to apply (patterns only, no copying):
 5. Danger or survival framing beats pure physics in the 'what if' group.
 
 Not done this session: no frame-by-frame review of more than one Short (the player paused after the first click, so only the first seconds were seen). Sample is small, so treat as hypotheses.
+
+## 2026-12-14 session (search listings only; players not opened, browser window too small to play video)
+- Brake explainers (crowded topic, huge spread): drum brake Short 2M (4 mo), disc/hydraulic 150K (1 d), 124K, 62K, 53K, 10K (9 h), 4.9K, 159 (1 d). Titles that did best are generic 'How X Works / Complete Working Animation' with a hashtag set; spread is mostly channel size and age, not format.
+- Story/character animation: 'Why He Waits Before Turning Off His Car' 26K (4 d, turbo cooldown, owner-behaviour hook); '1000 HP Civic sleeper' skit 24K (2 d); funny talking-car skits 1.3K-2.2K; four-way-stop 'why' Short 1.3K.
+- Own data this week (for contrast): 'Can an Airbag Go Off With No Crash?' 546, 'How Does a Car Clutch Work? (Spinning Handshake)' 463, tune cost 164, no-differential what-if 144, LSD ice 140, disc brakes 119; most others 2-70. Danger-question and named-analogy titles lead.
+- Lesson: owner-behaviour/danger questions ('Can X happen', 'Why he waits...') beat plain 'How X works' for small channels. Candidate prompt tweak: favour 'Can/Does/Why does my car...' titles. Not applied (one session, listings only).
