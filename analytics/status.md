@@ -1,10 +1,12 @@
 # Watchdog status
-Checked: 2026-12-14 20:55 UTC (12:55 PT)
 
-1. Scheduled tasks: PASS. Shorts, long-form, comments, snapshots, trend scout, optimizer, watchdog all enabled; last runs succeeded or running now; no suspensions. Old one-shot reminder tasks ended as designed (competitor-watch chain not rescheduled after Dec 13).
-2. Expected uploads: PASS. All 5 Shorts slots and both long-form slots in the last 24 h published (7 uploads). No upload_video failures since Dec 11 04:10Z (cap). Only failures: update_video_thumbnail (channel not verified), known.
-3. Speko credit: PASS. $3.29 (threshold $2.00); observed burn about $0.5/day since Dec 11, so about 3-4 days to the $1.50 long-form floor, sooner at $1.5-2/day.
-4. Channel signals: PASS. All videos public; no unanswered comments older than 6 h; newest videos have views (newest, 2 h old, has 0 so far); titles look fine.
-5. Repo: PASS. No MP4s in root; requests.md changed today.
-5b. Pending proposals: 5 PENDING (P-20261211-1, -2, -3, P-20261214-1, -2).
-Overall: ROADBLOCK (owner approvals pending).
+Checked: 2026-12-15 00:53 UTC (2026-12-14 16:53 PT)
+
+1. Scheduled tasks: PASS. All enabled tasks last_run SUCCEEDED, none suspended or ended unexpectedly (Shorts 23:23Z, long-form 20:51Z, comments 23:17Z, snapshots 22:41Z, optimizer 11:37Z, trend scout 22:11Z). Shorts cron `23 7,10,15,17,21` PT, long-form `47 12,18` PT, unchanged.
+2. Expected uploads: PASS. 7 uploads in last 24 h (Shorts 01:35Z, 05:33Z, 15:36Z, 18:37Z, 23:45Z; long-form 03:51Z, 22:06Z). Every due slot has a video. No refused uploads since the Dec 11 04:10Z cap error (HTTP 400 exceeded number of videos).
+3. Speko credit: PASS. $3.13 (above $2.00). At $1.5-2/day the long-form stop ($1.50) is reached in about 1 day; observed burn is lower (about $0.4-0.6/day since Dec 11).
+4. Channel signals: PASS with notes. All 42 videos public. Comment replies going out (only open top-level comment has 1 reply). No video older than 24 h at zero views (lowest: battery Short 2 views). Thumbnails: every update_video_thumbnail refused (channel not verified); known.
+5. Repo: PASS. No MP4s in repo root; requests.md updated 2026-12-14 15:45 PT.
+5b. Pending proposals: 5 PENDING (P-20261211-1, -2, -3, P-20261214-1, P-20261214-2). ROADBLOCK-level.
+
+Overall: ROADBLOCK (pending proposals only).
