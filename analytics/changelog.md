@@ -44,3 +44,5 @@ Format: date | change | hypothesis | metric | baseline
 - QUALITY CHECK (g2): latest 10 uploads (Dec 14 03:51Z on) have a median ~13 views at 7-35 h vs ~38 for the 10 before (two hits 550, 464); not age-matched (most are under 24 h), but the trend is down. Weakest slot is long-form (BMW Wagon vs McLaren 1 view at 7 h, EV 13, Turbo 5): P-20261214-1 (1 long-form a day) would apply this; needs owner approval. Sameness: last two Shorts were both supercar matchups with a dramatized spec format (46 and 19 views); directive holds further ones.
 - Uploads: 7 in the last 24 h versus 7 planned; no refused uploads since Dec 11 04:10Z; 7 thumbnail refusals (channel unverified). No retitles (they moved nothing on Dec 12-13).
 - Speko $2.81 (was $3.31 on Dec 14, about $0.5/day): long-form stops under $1.50 in about 2.5 days, Shorts under $1.00 in about 3.5 days. Top-up needed by Dec 17.
+
+- 2026-12-15 16:42Z analytics snapshot #22: 46 videos, 5,421 views (+198 in 6 h); Mustang GT vs 488 Short +84 (take-off candidate, "Can ...?" title).
