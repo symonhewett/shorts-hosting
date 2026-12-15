@@ -1,12 +1,11 @@
 # Watchdog status
 
-Checked: 2026-12-15 08:55 UTC (2026-12-15 00:55 PT)
+Checked: 2026-12-15 12:55 UTC (04:55 PT)
 
-1. Scheduled tasks: PASS. All enabled tasks last_run SUCCEEDED, none suspended or ended unexpectedly (Shorts 05:23Z, long-form 02:51Z, comments 07:17Z, snapshots 04:41Z, optimizer 2026-12-14 11:37Z, trend scout 2026-12-14 22:11Z). Shorts cron `23 7,10,15,17,21` PT, long-form `47 12,18` PT, unchanged. Disabled tasks are fired one-shots.
-2. Expected uploads: PASS. 7 uploads in last 24 h (Shorts 2026-12-14 15:36Z, 18:37Z, 23:45Z, 12-15 01:35Z, 05:46Z; long-form 22:06Z, 12-15 04:00Z). Every due slot has a video. No refused uploads since the Dec 11 04:10Z cap error; only failures are custom-thumbnail refusals (channel not verified, known).
-3. Speko credit: PASS. $2.81 (above $2.00). Burn about $0.3-0.6/day, so roughly 3+ days before the $1.50 long-form stop; top up soon.
-4. Channel signals: PASS. All 45 recent videos public. Comment replies going out (only open top-level comment already has 1 reply). No video older than 24 h at zero views (lowest: battery Short 2 views).
-5. Repo: PASS. No MP4s in repo root; requests.md last changed 2026-12-14 15:45 PT.
-5b. Pending proposals: 5 PENDING (P-20261211-1, -2, -3, P-20261214-1, P-20261214-2). ROADBLOCK-level.
-
-Overall: ROADBLOCK (pending proposals only).
+- Scheduled tasks: PASS. All 7 recurring tasks enabled, last_run SUCCEEDED, none suspended or ended (Shorts, long-form, comment replies, snapshots, trend scout, optimizer, competitor watch next 2026-12-17). Crons unchanged (Shorts 07:23/10:23/15:23/17:23/21:23 PT; long-form 12:47/18:47 PT).
+- Expected uploads: PASS. All 7 slots since 2026-12-14 04:55 PT published (Shorts +13-24 min, long-forms +1.3 h). Last 24 h: 7 uploads. No failed upload_video since 2026-12-11 04:10Z ("exceeded the number of videos").
+- Action history: WARN. update_video_thumbnail refused on every long-form ("channel is not verified"), latest 2026-12-15 04:00Z. No refused uploads or replies.
+- Speko credit: PASS (borderline). $2.81 (over the $2.00 line), but at about $1.5-2/day that is about 1.5-2 days; long-form stops under $1.50.
+- Channel signals: PASS. All videos public; no zero-view videos older than 24 h (lowest: battery Short 2 views at 60 h; long-forms 3-13 views); 1 recent comment, already replied; no broken titles.
+- Repo: PASS. No MP4s in the repo root; requests.md updated today.
+- Pending proposals: 5 PENDING (P-20261211-1, -2, -3, P-20261214-1, -2).
