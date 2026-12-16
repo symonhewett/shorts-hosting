@@ -54,3 +54,12 @@
 - Hypothesis: removes wasted calls and render time with no loss (no thumbnail has ever been accepted).
 - Metric: zero update_video_thumbnail failures in get_action_history; long-form run time.
 - Baseline: 7 refused thumbnail updates Dec 10-14 (plus 3 earlier malformed-param failures).
+
+## P-20261216-1 | PENDING | Car Shorts: make and upload 1 Short (5 a day) (trig_01Y7VekFHQDefobVs1gTJmPV)
+- Date: 2026-12-16
+- Why it could not be applied: update_trigger denied: "Permission for this action was denied by the Claude Code auto mode classifier" (no explanation given).
+- Change type: cadence (quality over volume, g2: drop the weakest Shorts slot, 15:23 PT, 5 -> 4 Shorts a day)
+- EXACT change: old cron `CRON_TZ=America/Los_Angeles 23 7,10,15,17,21 * * *` -> new cron `CRON_TZ=America/Los_Angeles 23 7,10,17,21 * * *`
+- Hypothesis: the 15:23 PT slot (publishes about 23:40Z) is the weakest; dropping it raises views per Short, adds variety per video and saves a little voice credit.
+- Metric: median views at 48 h of the latest 10 uploads vs the 10 before; revert if no better after 5 days.
+- Baseline: 48 h median 30 (latest 10 with 48 h data) vs 42 (the 10 before); the drop is largely two hits in the earlier group, and at 24 h it is not falling (18.5 vs 14.5), so this is a weak case. 24 h views by slot: 15:23 PT median about 13, next weakest 10:23 PT about 22 (n=5 each).

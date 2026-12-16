@@ -46,3 +46,13 @@ Format: date | change | hypothesis | metric | baseline
 - Speko $2.81 (was $3.31 on Dec 14, about $0.5/day): long-form stops under $1.50 in about 2.5 days, Shorts under $1.00 in about 3.5 days. Top-up needed by Dec 17.
 
 - 2026-12-15 16:42Z analytics snapshot #22: 46 videos, 5,421 views (+198 in 6 h); Mustang GT vs 488 Short +84 (take-off candidate, "Can ...?" title).
+
+## 2026-12-16
+- PROPOSED, NOT APPLIED (auto mode denied update_trigger): P-20261216-1, Shorts cron 5 -> 4 a day (drop 15:23 PT). No other scheduled-task change attempted this run.
+- APPLIED: requests.md: lifted the Dec 15 hold on matchup Shorts, limited to cheap-underdog vs dream car with both prices in a 'Can ...?' title; retired the Dec 12 variety directive (done). Hypothesis: the recipe behind the two newest hits lifts views. Metric: 24 h views of the next 3 such Shorts vs Shorts 24 h median 28. Baseline: GTI-GT3 360 (6 h), Mustang-488 222 (24 h); supercar-vs-supercar 46 (24 h) and 1 (12 h).
+- HOOK TEST (Dec 15) still open: under 5 per variant.
+- REVIEW: Dec 12 topic additions and variety line: clusters did vary; keep. Retitles Dec 11-12: no effect, no more retitles.
+- QUALITY CHECK (g2): 48 h median 30 vs 42 (mean 47 vs 138, two hits in the earlier group); 24 h median 18.5 vs 14.5. Mixed. Last 6 Shorts not three-in-a-row alike.
+- Uploads: 7 of 7 in the last 24 h, no refused uploads; thumbnails refused (unverified channel). Speko $2.42 (about $0.4-0.5/day): long-form stops under $1.50 in about 2 days.
+- To watch: comment replies posted nothing at 03:18/05:18/07:18Z while 3 comments arrived 02:36-07:00Z (one is an app promo); re-check after the 15:18Z run.
+
