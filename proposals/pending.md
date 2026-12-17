@@ -27,8 +27,8 @@
 - Why it could not be applied: update_trigger refused (needs live user approval). Re-files the Dec 10 proposal, which was never saved to this file.
 - Change type: edit prompt (two small edits)
 - EXACT change:
-  - FIND: `teases a twist ('Why X ...', 'What if ...', 'Stop doing Y', 'N mods that ...') ending in ' #shorts', and 2-3 topical hashtags in the description`
-  - REPLACE WITH: `teases a twist ('Why X ...', 'What if ...', 'Stop doing Y', 'N mods that ...'), plain and keyword-first, 20-45 characters, with NO ' #shorts' suffix, and 2-3 topical hashtags in the description with #shorts first`
+  - FIND: `teases a twist ('Why X ...', 'What if ...', 'Can X ...?', 'Stop doing Y', 'N mods that ...', 'A vs B: which wins?') ending in ' #shorts', and 2-3 topical hashtags in the description`
+  - REPLACE WITH: `teases a twist ('Why X ...', 'What if ...', 'Can X ...?', 'Stop doing Y', 'N mods that ...', 'A vs B: which wins?'), plain and keyword-first, 20-45 characters, with NO ' #shorts' suffix, and 2-3 topical hashtags in the description with #shorts first`
   - FIND: `a title ending in ' #shorts' (max 100 chars)`
   - REPLACE WITH: `a plain keyword-first title without a ' #shorts' suffix (max 100 chars)`
 - Hypothesis: the suffix wastes title space and is not needed for Shorts classification.
@@ -63,3 +63,4 @@
 - Hypothesis: the 15:23 PT slot (publishes about 23:40Z) is the weakest; dropping it raises views per Short, adds variety per video and saves a little voice credit.
 - Metric: median views at 48 h of the latest 10 uploads vs the 10 before; revert if no better after 5 days.
 - Baseline: 48 h median 30 (latest 10 with 48 h data) vs 42 (the 10 before); the drop is largely two hits in the earlier group, and at 24 h it is not falling (18.5 vs 14.5), so this is a weak case. 24 h views by slot: 15:23 PT median about 13, next weakest 10:23 PT about 22 (n=5 each).
+- Update 2026-12-17: views per upload at 48 h are no longer falling (median 31.5 for the latest 10 vs 18 for the 10 before), so the case for this cut is gone; optimizer suggests rejecting it.

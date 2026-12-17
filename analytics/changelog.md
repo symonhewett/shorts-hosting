@@ -56,3 +56,11 @@ Format: date | change | hypothesis | metric | baseline
 - Uploads: 7 of 7 in the last 24 h, no refused uploads; thumbnails refused (unverified channel). Speko $2.42 (about $0.4-0.5/day): long-form stops under $1.50 in about 2 days.
 - To watch: comment replies posted nothing at 03:18/05:18/07:18Z while 3 comments arrived 02:36-07:00Z (one is an app promo); re-check after the 15:18Z run.
 
+## 2026-12-17
+- REVIEW / REVERTED: Dec 13 'plain X Explained first' pick order in requests.md retired (its Shorts got 11-95 views at 24 h: disc brakes 95, turbo vs SC 72, suspension 23, power steering 11; median ~23 vs ~35 baseline).
+- APPLIED: requests.md PICK ORDER line: time-limited 'Can ...?' items before older evergreen ones. Hypothesis: timely danger questions beat evergreen explainers and stop expiring unused. Metric: 24 h views of those Shorts vs Shorts 24 h median (~19 for the latest 10 uploads); expired-unused items.
+- APPLIED: requests.md one long-form topic on a proven Short subject (brake fade). Hypothesis: long-forms built on a proven 'Can' topic beat the long-form 24 h median (~9). Metric: views at 72 h vs baseline median ~17.
+- UPDATED pending text only (still PENDING): P-20261211-3 FIND text now matches the live Shorts prompt; note added to P-20261216-1 (suggest reject). No update_trigger attempted, no new proposals.
+- QUALITY CHECK (g2): 48 h median 31.5 (mean 76) latest 10 vs 18 (mean 83) before; 24 h median 19 vs 15. Not falling. Last 6 Shorts not three-in-a-row alike.
+- Uploads 7/7 in the last 24 h, none refused; 16 thumbnail refusals in Windsor history (channel unverified).
+- Speko $2.06, about $0.41/day (long-form ~$0.16, Short ~$0.02): long-form stops under $1.50 around Dec 19, Shorts under $1.00 around Dec 23 without a top-up.
