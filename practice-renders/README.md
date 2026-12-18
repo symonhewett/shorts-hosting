@@ -5,3 +5,4 @@ Practice pieces made between the video runs (parts only, no cars). Newest last. 
 | Date | Exercise | Score /40 | Clip | Contact sheet |
 |---|---|---|---|---|
 | 2026-12-18 | Piston, rod and crank with correct kinematics (horizontal single-cylinder cutaway) | 32 | [mp4](2026-12-18-0944-piston-rod-crank.mp4) | [png](2026-12-18-0944-piston-rod-crank.png) |
+| 2026-12-18 | Brake rotor, caliper and pads (drilled vented rotor, split red caliper, exploded and reassembled, glowing rim) | 32 | [mp4](2026-12-18-1438-brake-rotor-caliper-pads.mp4) | [png](2026-12-18-1438-brake-rotor-caliper-pads.png) |

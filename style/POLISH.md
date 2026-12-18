@@ -57,6 +57,7 @@ Build each mechanism as real 3D parts with physically based materials: disc brak
 - Do not frame too close; leave the whole assembly inside the safe band with margin so it is never cropped.
 - A plain box caliper looks cheap; model rounded housings, bolts, bleed screws and piston bores.
 - Hubs and cavities rendered black; give dark parts some metalness/roughness and an environment map so they read as dark metal, not holes.
+- Clearcoat parts (red calipers): rim lights 0.3 max, clearcoat 0.5, roughness 0.38, or the bevels flare; heat glow goes on the outer radius only, never evenly; when exploding an assembly, show hidden parts (pads, pistons) from a side camera at the peak.
 - (Practice log in style/3D-LESSONS.md, with sample clips in practice-renders/.) Floor: never use the stock mirror blend on a bright environment, clamp and darken the reflection and fade it with an alpha plane; bloom threshold at least 1.5; no polished metal on big flat plates; changing a shadow camera size needs updateProjectionMatrix; put the key light to the side so shadows show; wide parts go horizontal for 16:9.
 
 ## Combining 3D with the real car photo (rule unchanged: cars are always real photo cutouts)
