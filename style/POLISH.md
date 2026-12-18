@@ -31,3 +31,35 @@ Read before building ANY video. Applies to Shorts and long-form. It adds to, and
 
 ## Report
 State which toolkit items were used and the P1-P8 result.
+
+---
+
+# 3D MODE (owner request Dec 18: "animations are rough and simple compared to competitors, make them much more 3D and detailed")
+
+Competitors that win (hydraulic clutch 3.3M, ABS 895K) use real 3D mechanism renders. We can do that here: a real WebGL 3D renderer was tested in this environment on Dec 18 and works in headless Chromium without a GPU.
+
+## Setup that was verified
+- `npm install three` in the project folder (no other install). Serve the project folder with a local static server (python3 -m http.server) and load pages over http, not file://, so ES modules and an importmap for `three` and `three/addons/` work.
+- Launch the browser from Playwright's pre-installed Chromium with the flags `--use-gl=angle --use-angle=swiftshader --enable-unsafe-swiftshader --ignore-gpu-blocklist` (software WebGL). Use `preserveDrawingBuffer: true` on the renderer.
+- Drive time yourself: expose a `window.frame(t)` function that poses the whole scene for time t and renders once; the capture script calls it per frame and saves `canvas.toDataURL('image/png')`. This keeps animation perfectly deterministic and synced to the audio timeline. Then encode with ffmpeg as before.
+- Measured cost: 1080x1920 with shadows plus bloom took about 1.5 s per frame (a 30 s Short is about 900 frames, about 22 minutes, so run it in the background and wait with a Monitor loop). For long-form use 1280x720 at 24 fps and render in 2-4 parallel chunks of frames. Lower shadow map size or drop bloom if the time budget needs it.
+
+## What to model (procedural geometry, no downloaded models)
+Build each mechanism as real 3D parts with physically based materials: disc brake (vented rotor with drilled holes and ribs, hub, caliper with pistons and pads), pistons and crank/rods with correct kinematics, valves and cams, gear sets and differentials, clutch plates and flywheel, turbo compressor and turbine wheels (blades from extruded shapes), belts and pulleys, springs and dampers, wheels and tyres, intake and exhaust pipes (TubeGeometry along curves). Use ExtrudeGeometry with holes and bevels, LatheGeometry for shafts and discs, RoundedBoxGeometry for housings, TubeGeometry for hoses and pipes, InstancedMesh for teeth, fins and bolts.
+- Materials: MeshStandardMaterial / MeshPhysicalMaterial with metalness 0.9-1.0 and roughness 0.2-0.4 for steel, clearcoat for painted parts (red calipers), rubber 0.9 roughness, emissive for heat glow.
+- Lighting: an environment map (RoomEnvironment through PMREMGenerator) for realistic metal reflections, one key directional light with soft shadows, a coloured rim light and a coloured fill light. Add a reflective floor or backdrop and light fog for depth.
+- Cutaways: make housings semi-transparent (transmission with depthWrite false) or slice them with clipping planes to show the inside; explode assemblies apart with eased motion, then re-assemble.
+- Flow: animated particles or tube-following spheres for air, oil and exhaust, coloured by temperature or pressure; glowing emissive parts for heat.
+- Camera: orbit, dolly and push-in with easing, focus on a sub-assembly (move the camera, dim other parts), different angle per scene (do not hold the same angle more than 3-4 seconds).
+
+## Lessons from the Dec 18 test scene (avoid these)
+- Keep bloom subtle (threshold high, strength about 0.3-0.5); the first test washed out the metal. Keep tone-mapping exposure about 0.9-1.0.
+- Do not frame too close; leave the whole assembly inside the safe band with margin so it is never cropped.
+- A plain box caliper looks cheap; model rounded housings, bolts, bleed screws and piston bores.
+- Hubs and cavities rendered black; give dark parts some metalness/roughness and an environment map so they read as dark metal, not holes.
+
+## Combining 3D with the real car photo (rule unchanged: cars are always real photo cutouts)
+- Render the 3D mechanism on a transparent canvas (`alpha: true`, transparent clear colour) and composite it over or beside the photo cutout, or cut away from the photo car to a full-frame 3D view of the part, then cut back. Never draw or model a car body; 3D is for parts and mechanisms (wheel, rotor, engine internals, turbo, driveline), the photo is the car.
+
+## Gate additions (add to the polish gate)
+(P9) at least 60% of the screen time of an explainer is real 3D-rendered mechanism (lit, shadowed, reflective), not flat 2D drawings; (P10) every 3D scene has a changed camera angle or move, a coloured rim light and a reflective floor or backdrop; (P11) bloom and glow are subtle and metal reads as metal. Report these with the P1-P8 result.
