@@ -1,0 +1,7 @@
+# 3D practice renders
+
+Practice pieces made between the video runs (parts only, no cars). Newest last. Clips are 1280x720, 24 fps, H.264, no audio. Scores are out of 40 (see style/3D-LESSONS.md for what each one taught).
+
+| Date | Exercise | Score /40 | Clip | Contact sheet |
+|---|---|---|---|---|
+| 2026-12-18 | Piston, rod and crank with correct kinematics (horizontal single-cylinder cutaway) | 32 | [mp4](2026-12-18-0944-piston-rod-crank.mp4) | [png](2026-12-18-0944-piston-rod-crank.png) |
