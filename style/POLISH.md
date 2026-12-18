@@ -1,0 +1,33 @@
+# POLISH STANDARD (owner request Dec 18: "videos do not look very polished, clean up rough edges, improve animations")
+
+Read before building ANY video. Applies to Shorts and long-form. It adds to, and never weakens, the safe zones, fact-check, cutout and self-review rules.
+
+## Rough edges found in the Dec 18 frame review (fix all of these)
+1. Dead space: roughly the bottom 35% of build/mods frames was empty dark gradient between the car and the caption, and the area beside the title was empty. Fill the frame: place the hero (car or mechanism) centred in the safe band (8%-78% height), scale it large (car about 90% of width), and use the lower area for the part or number being discussed.
+2. Cropped car: the first frame of one video had the car cut off by the frame edge. Nothing important may touch or cross the edge except a deliberate, animated entrance.
+3. Tiny, low-contrast text: stat labels (STOCK, WASTED SO FAR, base price) and the footer were too small and too grey. Minimum text height 4% of frame height (5% long-form), contrast ratio at least 4.5:1 against its background, and one consistent caption style per video (same size, weight, position).
+4. Flat schematics: boxes with thin outlines (ENGINE box, SUPERCHARGER box) looked like wireframes. Draw parts with layered fills, metallic or glossy gradients, inner shadows, highlights, soft drop shadows and rounded bevels; label with leader lines, not floating text.
+5. Static hero: the car sat motionless for seconds. Keep something alive on the hero at all times (see motion list).
+6. Plain background: one flat dark gradient in every video. Add depth: soft radial vignette, a floor with a faint reflection or contact shadow, slow-moving light sweep or bokeh, 2-3% film grain, and parallax between background, hero and foreground.
+7. Abrupt state changes: counters, labels and parts that pop in or out. Everything eases in and out.
+
+## Motion toolkit (use at least 5 per Short, 8 per long-form, varied from video to video)
+- Slow camera push-in or drift (1.00 to 1.06 scale over a scene) with ease-in-out, plus a match-cut or whip pan between scenes.
+- Car: gentle suspension bob and body pitch on accelerate or brake, wheel spin at the right rate (use wheel rotation, motion blur on fast spokes), subtle exhaust or heat shimmer on mod beats, headlight glow pulse, speed lines or road streaks behind during "fast" moments.
+- Parts flying in: arc path (not straight line), overshoot then settle (spring easing), small motion blur, a light flash or ring ping on impact, then the label slides in from the part.
+- Numbers: counters roll with easing and a brief scale pop at the final value; bars fill with ease-out; the running total ticks with a light sound.
+- Text: captions animate in word by word (pop, slide or mask reveal) and out; highlighted key word changes colour and scales 10%; no instant cuts of text.
+- Mechanisms: continuous rotation at correct ratios, flowing particle streams that follow the geometry, pulsing glow for heat or pressure, cutaway reveals (wipe or fade the housing away to show the inside).
+- Transitions: use a mix (whip pan, zoom-through, mask wipe, flip), never the same one three times in a row.
+
+## Render quality
+- Render at 2x device scale or supersample, then downscale (clean anti-aliased edges), 30 fps, encode H.264 CRF 18 (not 20-23), keep 1080x1920 (Shorts) / 1920x1080 (long-form) when the time budget allows.
+- Use easing everywhere (cubic or spring); no linear motion except constant-speed rotation.
+- Frame-check for popping: render a frame at every 0.1 s around each transition and confirm nothing jumps or flickers; check first and last frames (loop point).
+- Audio: voice clear, SFX under it, no clipping, no silence gaps over 0.3 s (see FLOW RULES), fade the last 150 ms.
+
+## Polish gate (add to the self-review; any "no" means fix and re-render, max 2 rounds)
+(P1) no empty zone larger than about 25% of the frame without motion or content; (P2) nothing cropped by the frame edge except animated entrances; (P3) all text at minimum size and contrast, one caption style; (P4) parts are layered and shaded, not outlined boxes; (P5) the hero is never static for more than 1 second; (P6) at least 5 (Shorts) / 8 (long-form) items from the motion toolkit used, with eased timing; (P7) background has depth (vignette, floor or reflection, grain, parallax); (P8) no popping, flicker or jump at transitions, loop point is smooth.
+
+## Report
+State which toolkit items were used and the P1-P8 result.
