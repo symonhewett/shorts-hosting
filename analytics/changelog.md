@@ -64,3 +64,10 @@ Format: date | change | hypothesis | metric | baseline
 - QUALITY CHECK (g2): 48 h median 31.5 (mean 76) latest 10 vs 18 (mean 83) before; 24 h median 19 vs 15. Not falling. Last 6 Shorts not three-in-a-row alike.
 - Uploads 7/7 in the last 24 h, none refused; 16 thumbnail refusals in Windsor history (channel unverified).
 - Speko $2.06, about $0.41/day (long-form ~$0.16, Short ~$0.02): long-form stops under $1.50 around Dec 19, Shorts under $1.00 around Dec 23 without a top-up.
+
+## 2026-12-18
+- NO LIVE CHANGE. update_trigger not attempted (refused every time since Dec 10; 6 proposals PENDING). Updated P-20261216-1 note only: 15:23 PT and 10:23 PT slots now clearly weakest (3-10 views at 11-18 h vs 31-147 for the 17:23/21:23 PT slots). Metric if applied: 48 h median of latest 10 vs previous 10 (31.5 vs 18 on Dec 17).
+- QUALITY CHECK (g2): last 6 Shorts vary (hydroplaning, GT3 build, tire sidewall, shaving, GTI wagon, BMW mods); no three-in-a-row sameness. Cheap-vs-dream 'Can a $X Y Catch a $Z W?' format is erratic: GTI-GT3 394, Mustang-Lambo 3, Boxster-GT3 4 -> keep the Dec 16 'cheap underdog' lift limited, judge after 5.
+- Uploads: 6 successful in the 24 h before this run (plan 7); no refused uploads; 17 thumbnail refusals (channel unverified). 12:47 PT Dec 17 long-form slot missing (watchdog).
+- Speko $1.71: long-form (stops under $1.50) likely stops after the next run or two; Shorts stop under $1.00 around Dec 22. Owner top-up needed.
+- Next idea to test: Shorts only in 00-05 UTC / 12-17 UTC windows; '$ on an old <car>: which mods' as a third data point.
