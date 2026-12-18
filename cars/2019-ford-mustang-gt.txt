@@ -2,3 +2,4 @@
 Notes: stock about 460 hp (estimate), used price roughly $25-35k (estimate). Rear-wheel drive V8 muscle car.
 Cutout re-cleaned Dec 14 2026 (glass repainted, wheel-bottom debris removed, edge fringe trimmed); verified on dark and bright backgrounds.
 Re-cut Dec 15 2026 (long-form): smooth outline, wall strip at front bumper removed, glass repainted anti-aliased; verified.
+Re-cut Dec 17 2026 (long-form): dark blob on the rear spoiler repainted with spoiler tones; verified on dark and bright. Used in a GTI vs Mustang GT comparison long-form Dec 17 2026.
