@@ -32,3 +32,10 @@ Not done this session: no frame-by-frame review of more than one Short (the play
 - Story/character animation: 'Why He Waits Before Turning Off His Car' 26K (4 d, turbo cooldown, owner-behaviour hook); '1000 HP Civic sleeper' skit 24K (2 d); funny talking-car skits 1.3K-2.2K; four-way-stop 'why' Short 1.3K.
 - Own data this week (for contrast): 'Can an Airbag Go Off With No Crash?' 546, 'How Does a Car Clutch Work? (Spinning Handshake)' 463, tune cost 164, no-differential what-if 144, LSD ice 140, disc brakes 119; most others 2-70. Danger-question and named-analogy titles lead.
 - Lesson: owner-behaviour/danger questions ('Can X happen', 'Why he waits...') beat plain 'How X works' for small channels. Candidate prompt tweak: favour 'Can/Does/Why does my car...' titles. Not applied (one session, listings only).
+
+## Dec 17 session (run Dec 18, search listings only; players not opened)
+- Searches: "car animation shorts how it works" and "cheap car vs supercar mods animated shorts" (Shorts filter).
+- Explainers: "Hydraulic Clutch System Working Animation" 3.3M (3w, Engineering School, long 3D animation); "How ABS Braking System Works" 895K (6d, same channel); small channels' 50-second Shorts engine/airbag 1.5K-1.9K. Reach again depends on channel size; 3D-animation style from big channels wins.
+- Cheap-vs-expensive formats: "Broke vs Rich Car Guys | $0 vs $8,000 Exhaust" 147K (1d); "JDM vs Daily | The $0 Turbo" 36K (12h); BeamNG "Cheap Car vs Supercar - Who Survives" 1.1K. Hooks use a price contrast and a "vs" in the title; the $0 vs $8,000 framing is the strongest.
+- Our own newest uploads appear in the same search: "Can a $25K Boxster Catch a $270K GT3? Build Math" 7 views at 17h; "Honest Build vs Fake Badges" 30 views at 14h (too early to judge).
+- Lesson candidate (not applied): price-contrast titles with a concrete cheap number ("$0 vs $8,000") out-pull plain "Can X catch Y" titles. Revisit once our cheap-vs-supercar Shorts have 48 h of data.
