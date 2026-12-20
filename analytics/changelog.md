@@ -71,3 +71,10 @@ Format: date | change | hypothesis | metric | baseline
 - Uploads: 6 successful in the 24 h before this run (plan 7); no refused uploads; 17 thumbnail refusals (channel unverified). 12:47 PT Dec 17 long-form slot missing (watchdog).
 - Speko $1.71: long-form (stops under $1.50) likely stops after the next run or two; Shorts stop under $1.00 around Dec 22. Owner top-up needed.
 - Next idea to test: Shorts only in 00-05 UTC / 12-17 UTC windows; '$ on an old <car>: which mods' as a third data point.
+
+## 2026-12-20
+- NO LIVE CHANGE. update_trigger not attempted (refused every time since Dec 10; 6 proposals still PENDING, none new). Nothing to optimize while the system is not producing.
+- OUTAGE: no upload since 2026-12-19 00:06Z (about 36 h, about 10 planned uploads missed). Every task last_run since 12-20 02:51Z (long-form, replies, snapshots, trend scout, watchdog, 3D practice) is FAILED with ROUTINE_RUN_FAILURE_REASON_USAGE_LIMIT_REACHED (the Claude plan usage limit, not an upload cap; no failed upload_video in Windsor history). Owner action: check plan usage/limits or raise them.
+- Speko $1.50 (was $1.71 on Dec 18): long-form needs 1.50 or more, Shorts stop under $1.00. Top-up needed.
+- Evidence: 69 videos, 7,562 views (Dec 18 snapshot 7,206). Latest Shorts: Spare Tire 60 (about 30 h), Fuel Light 130, BMW Wagon 4 Mods 112; weak slots again 18-23 UTC (Boxster vs BMW 5). Long-forms stay near 1-4 views at under 24 h.
+- Idea to test next: when runs resume, cut long-form to one a day (P-20261214-1) and drop the 15:23 PT Short slot (P-20261216-1) to concentrate spend on 00-05 UTC slots.
