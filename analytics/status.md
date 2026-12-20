@@ -1,9 +1,9 @@
-# Watchdog status (2026-12-20 16:55 UTC / 08:55 PT)
+# Watchdog status (2026-12-20 20:55 UTC / 12:55 PT)
 
-- Task health: PARTIAL - all enabled tasks present, none disabled/suspended, crons unchanged (Shorts 7,10,15,17,21 PT; long-form 12:47, 18:47 PT). Recent last_run FAILED with USAGE_LIMIT_REACHED (Claude usage limit): long-form 2026-12-20T02:51Z, 3D practice 06:31Z, trend scout 10:11Z. Later runs succeeded (Shorts 15:23Z, comments 15:18Z, snapshots 16:41Z, optimizer 11:37Z), so the limit looks cleared.
-- Uploads: FAIL - only 1 upload in the last 24 h (Mustang Stage 1 Short, 15:50Z Dec 20). Previous upload 2026-12-19T00:06Z, a ~39 h gap. Missed slots: Dec 19 Shorts 10:23, 15:23, 17:23, 21:23 PT and long-form 12:47 and 18:47 PT. The Shorts 07:23 PT slot on Dec 20 uploaded.
-- Action history: PASS - no failed upload_video or reply_to_comment actions; only thumbnail refusals (channel not verified).
-- Speko credit: FAIL - $1.49 (under $2.00, auto top-up off). Below the $1.50 long-form floor, so the 12:47 PT long-form will refuse to run. Shorts need $1.00, about 1 day left at $1.5-2/day.
-- Channel signals: PASS - all 70 recent videos public, none with zero views, no unanswered comments found (comment query empty Dec 18-20).
-- Repo: PASS for MP4s (none in root). requests.md last changed 2026-12-18 16:06 PT (over 2 days; trend scout run failed on the usage limit).
+- Task health: PARTIAL - all enabled tasks present, none suspended, crons unchanged (Shorts 7,10,15,17,21 PT; long-form 12:47, 18:47 PT). Trend scout last_run FAILED (USAGE_LIMIT_REACHED, 10:11Z). Long-form 12:47 PT run at 20:51Z "succeeded" in 21 s, so it most likely skipped (credit under $1.50).
+- Uploads: FAIL - only 2 uploads in the last 24 h (Mustang Stage 1 Short 15:50Z, Car Heater Short 18:41Z, both Dec 20). No uploads between 2026-12-19T00:06Z and 15:50Z Dec 20. Missed: Dec 19 12:47 and 18:47 long-form; Dec 19 15:23, 17:23, 21:23 PT Shorts. Dec 20 07:23 and 10:23 PT Shorts uploaded. 12:47 PT long-form not yet due.
+- Action history: PASS - no failed upload_video or reply_to_comment since Dec 11; only thumbnail refusals (channel not verified).
+- Speko credit: FAIL - $1.47 (under $2.00, auto top-up off). Below the $1.50 long-form floor, so long-forms will not run. Shorts stop at $1.00, so about 0.5 day left.
+- Channel signals: PASS - recent videos public, none with zero views, no unanswered comments found.
+- Repo: PASS - no MP4s in repo root; requests.md updated Dec 20.
 - Pending proposals: 6 (P-20261211-1, P-20261211-2, P-20261211-3, P-20261214-1, P-20261214-2, P-20261216-1)
