@@ -1,44 +1,43 @@
 # Channel insights (auto-generated, overwritten each run)
-Updated: 2026-12-20 22:42 UTC | Snapshot #38 (previous 16:42, 6 h gap; history 10 days, oldest video ~259 h).
-Channel: 71 videos (54 Shorts, 17 long), 7,953 lifetime views (+305 in 6 h), 20 subscribers (flat since 12-11; subs data ends 12-17).
-Data is Windsor cache (~6 h old, no refresh on this plan). Traffic (30 d, 7,068 views): Shorts feed 72%, search 13%, subscribers 8%, channel page 3%, related 2%, other 2%. Feed comes in bursts; search is steadiest.
-Avg view % above 100 = looping on tiny samples (noise).
+Updated: 2026-12-21 04:42 UTC | Snapshot #39 (previous 12-20 22:42, 6 h gap; history 11 days, oldest video ~265 h).
+Channel: 73 videos (57 Shorts, 16 long), 8,255 lifetime views (+302 in 6 h). Subscribers 20 (flat; subs data stale).
+Windsor YouTube API quota was exhausted this run: per-video avg view % / subs_gained are carried forward from the 12-20 22:42 snapshot (blank for 2 new videos); subscriber trend unavailable.
+Traffic (30 d, 7,333 views): Shorts feed 5,210 (71%), search 1,058 (14%), subscribers 571 (8%), channel page 229 (3%), related 134, other pages 115, rest <10 each. Feed is bursty, search steady.
 
 ## Movement
-- TAKE-OFF: "What a Stage 1 Really Costs on a Mustang GT" Short (28 s, posted 15:50 UTC): 39 -> 275 views in 6 h, fastest start on the channel.
-- Also moving: Fuel Light +30 (183 at 55 h), Spare Tire +24 (95 at 47 h).
-- Common thread of the 3 risers (Stage 1, Fuel Light, Spare Tire): all Shorts <=45 s, a concrete real-world cost or practical question ("What it really costs", "Can you really..."), posted 00-17 UTC. n=3, hint only.
-- Too young: Car Heater Short 1 view at 4 h (posted 18:41 UTC, the weak slot).
+- Best movers in 6 h: Oil Short "What Happens If You NEVER Change Your Oil?" +144 in 2.7 h (new, fastest start since Stage 1); "Can a $30K Mustang GT Catch a $200K+ Porsche GT3?" +101 in 4.9 h (new).
+- Stage 1 Short flattened: 275 at 7 h -> 298 at 13 h (+23). The burst was front-loaded; check at 72 h before calling it a hit.
+- Common thread of the two new risers: Shorts <=45 s, a stark yes/no or consequence hook ("NEVER", "$30K vs $200K+"), both posted ~23:45 UTC. n=2, hint only.
+- Too young (<24 h): Car Heater Short 12 views at 10 h (18:41 UTC slot, weak).
 
 ## Top 5 by views (age h)
-1. Engine Layouts Explained (long) 1,295 (259)  2. Manual Transmission Explained 695 (258)  3. Airbag No Crash 555 (189)  4. Clutch 476 (199)  5. Mustang GT vs 488 410 (141)
-## Top 5 by views/day (age >=24 h)
-1. Engine 120  2. GTI vs GT3 Short 84  3. Fuel Light 80  4. Airbag 70  5. Mustang vs 488 70
-(Stage 1 is on 940/day at 7 h, too young to rank.)
+1. Engine Layouts Explained (long) 1,295 (265)  2. Manual Transmission Explained 695 (264)  3. Airbag No Crash 555 (195)  4. Clutch 476 (205)  5. Mustang GT vs 488 410 (147)
+## Top 5 by views/day (age >= 24 h)
+1. Engine 117  2. Golf GTI vs GT3 Short 80  3. Fuel Light 72  4. Airbag 68  5. Mustang vs 488 67
 
-## Comparisons (videos >=24 h old, n=69; medians; hints only)
-- Age curve (median views): Shorts 7.5 at 6 h, 28.5 at 24 h, 55.5 at 72 h (n=48-50); long 2 / 9 / 23 (n=14-15). Shorts earn most in the first 24 h; longs creep.
-- Format: Shorts n=53 median 56 vs long n=16 median 24 (long mean 130 only from Engine). Likes/views 2.0% both. Avg view % median 61 short vs 32 long. Shorts better, medium confidence.
-- Kind (all): explainer n=44 median 45.5; mod-advice n=7 median 77; build n=13 median 29 (Shorts n=10 median 49; long builds are the weak part). Listicle n=2, comparison n=2, viewer-request n=1 = noise.
-- Title (Shorts only): "...Explained" n=13 median 67 (8 subs, 5.2/1k views); "Can ...?" n=11 median 88 but likes/views only 0.7%; How n=7 median 29; Why n=5 median 39; What n=3 median 151 (noise, but Stage 1 now makes it 4 strong). "$ first" n=2, "N things" n=2: noise.
-- Length (Shorts): <=35 s n=29 median 56; 36-45 s n=17 median 43; 46-60 s n=7 median 98 (5.1 subs/1k). Small top bucket, no reliable effect.
-- Hour published (UTC), Shorts: 00-05 n=27 median 95; 12-17 n=8 median 118; 18-23 n=17 median 15. 18-23 is 6-8x weaker; most solid hint (medium), not controlled for topic.
-- Subs per 1k views: only explainers gained subs (18 total, 3.3/1k) vs 0 for build/mod-advice. 18 subs is too few to be meaningful.
-- Car featured: under 5 videos per car: noise. Comments: 16 total on the channel, too few to analyse.
+## Comparisons (videos >= 24 h old, n=69; medians; hints only)
+- Age curve (median views): Shorts 8 at 6 h, 29 at 24 h, 43 at 72 h (n=44-51); long 2 / 9.5 / 23 (n=12-15). Shorts earn most in the first 24 h.
+- Format: Shorts n=53 median 56 vs long n=16 median 24 (long mean 130 only because of Engine). Likes/views 2.0% overall. Shorts better, medium confidence.
+- Kind: explainer n=44 median 45.5; mod-advice n=7 median 77; build n=13 median 29; listicle n=2, comparison n=2, viewer-request n=1 = noise.
+- Title pattern (Shorts): "Can ...?" n=13 median 88; "...Explained" n=8 median 80; "What ..." n=3 median 151 (noise, but consistent); How n=10 median 36; Why n=5 median 39. How/Why openers are the weak ones (low-medium confidence).
+- Length (Shorts): <=35 s n=29 median 56; 36-45 s n=17 median 43; 46-60 s n=7 median 98. Small top bucket, no reliable effect.
+- Hour published (UTC), Shorts: 00-05 n=27 median 96; 12-17 n=8 median 118; 18-23 n=17 median 15. The 18-23 weakness is now shaky: the two best new Shorts went up at 23:45 UTC, the weak Heater at 18:41. Topic likely matters more than slot; keep avoiding ~18:00-19:00 until more data.
+- Subs: 18 subs on the whole channel, all from explainers; too few to rank anything. Comments: 16 total, noise. Car featured: <5 per car, noise.
+- Avg view % is inflated by looping on tiny samples; do not rank on it.
 
 ## Do more of
-- "What X really costs" Shorts, 25-35 s, one concrete number as the hook (Stage 1 275 in 6 h; Accord $1,000 167; BMW Wagon 121). Low-medium.
-- "<System> Explained" Shorts, 40-60 s (medium-low; only kind that gains subs).
-- "Can you really ...?" practical driving myths, verdict in first 3 s (Fuel Light 183, Spare Tire 95; n=2).
-- Post 00-17 UTC (medium-low). Broad universal long-forms only (Engine 1,295).
+- Consequence/cost hooks with a stark number or "NEVER": Oil 144 in 3 h, Stage 1 298, GT3 Short 101 in 5 h. Low-medium.
+- "Can you really ...?" practical myths with the verdict in 3 s (Fuel Light 183, Spare Tire 109).
+- "<System> Explained" Shorts, 40-60 s (only kind that gained subs; medium-low).
+- Broad, universal long-forms only (Engine 1,295).
 
 ## Stop or change
-- Long-form builds and Giant Killer builds (median 24 h views ~9; recent ones 4-29 total).
-- Supercar vs supercar "who wins on paper" and niche "Build Math" Shorts (single digits).
-- 18-23 UTC Short slots: move to 00-05 or 12-17 UTC; re-judge after 10 more videos.
+- Long-form builds and Giant Killer builds (median 24 h views ~9).
+- "Who wins on paper" supercar vs supercar and niche "Build Math" Shorts (single digits).
+- "How X works" openers: swap for a consequence question ("What happens if...").
 - Never judge a Short before 24 h or a long-form before 72 h.
 
 ## Next video suggestions
-1. "What a Stage 2 Really Costs on a Mustang GT" Short, 25-30 s: open with the total in dollars on screen in 2 s, then three line items; post 12-17 UTC. Repeat the format with another car's price ("What a Stage 1 Really Costs on a Golf GTI").
-2. "Can You Really Drive With the Check Engine Light On for a Month?" Short, 35-45 s: verdict in the first 3 s, then why.
-3. "Torque Converter Explained" Short, 45-55 s: open with "Why doesn't an automatic stall at a red light?" and answer by 5 s; post 00-05 UTC.
+1. "What Happens If You Never Rotate Your Tires?" Short, 25-35 s: consequence in the first 2 s on screen, then the three failures. Post 00-05 or 12-17 UTC.
+2. "What a Stage 2 Really Costs on a Mustang GT" Short, 25-30 s: total dollars at 0 s, three line items; follow the Stage 1 format.
+3. "Can You Really Drive With the Check Engine Light On for a Month?" Short, 35-45 s: verdict in the first 3 s, then why.
