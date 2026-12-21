@@ -2,7 +2,7 @@
 Updated: 2026-12-21 04:42 UTC | Snapshot #39 (previous 12-20 22:42, 6 h gap; history 11 days, oldest video ~265 h).
 Channel: 73 videos (57 Shorts, 16 long), 8,255 lifetime views (+302 in 6 h). Subscribers 20 (flat; subs data stale).
 Windsor YouTube API quota was exhausted this run: per-video avg view % / subs_gained are carried forward from the 12-20 22:42 snapshot (blank for 2 new videos); subscriber trend unavailable.
-Traffic (30 d, 7,333 views): Shorts feed 5,210 (71%), search 1,058 (14%), subscribers 571 (8%), channel page 229 (3%), related 134, other pages 115, rest <10 each. Feed is bursty, search steady.
+Traffic (30 d, 7,331 views): Shorts feed 5,210 (71%), search 1,058 (14%), subscribers 571 (8%), channel page 229 (3%), related 134, other pages 115, rest <10 each. Feed is bursty, search steady.
 
 ## Movement
 - Best movers in 6 h: Oil Short "What Happens If You NEVER Change Your Oil?" +144 in 2.7 h (new, fastest start since Stage 1); "Can a $30K Mustang GT Catch a $200K+ Porsche GT3?" +101 in 4.9 h (new).
