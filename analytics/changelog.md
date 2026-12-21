@@ -78,3 +78,11 @@ Format: date | change | hypothesis | metric | baseline
 - Speko $1.50 (was $1.71 on Dec 18): long-form needs 1.50 or more, Shorts stop under $1.00. Top-up needed.
 - Evidence: 69 videos, 7,562 views (Dec 18 snapshot 7,206). Latest Shorts: Spare Tire 60 (about 30 h), Fuel Light 130, BMW Wagon 4 Mods 112; weak slots again 18-23 UTC (Boxster vs BMW 5). Long-forms stay near 1-4 views at under 24 h.
 - Idea to test next: when runs resume, cut long-form to one a day (P-20261214-1) and drop the 15:23 PT Short slot (P-20261216-1) to concentrate spend on 00-05 UTC slots.
+
+## 2026-12-21
+- APPLIED: requests.md PICK ORDER now puts consequence/cost-hook items first (rotate tires, Stage 2 cost, check-engine-light month, flooded road, gas+brake). Hypothesis: consequence/cost hooks keep out-performing How/Why openers. Metric: 24 h views of the next 5 such Shorts vs Shorts 24 h median (28.5). Baseline: Oil 327 (9 h), Stage 1 332, GT3 Short 143 (11 h); How/Why openers median 36-39.
+- NO LIVE TASK CHANGE: update_trigger not attempted (refused every time since Dec 10; 6 proposals PENDING, none new this run).
+- QUALITY CHECK (g2): Shorts >36 h old: latest 10 median 80.5 vs previous 10 median 47: not falling. Last 6 Shorts vary in topic/hook (oil, GT3, heater, stage 1, spare tire, GTI-Boxster); no sameness.
+- Uploads: 5 in the 24 h to 11:00Z (05:46, 02:02, 23:45, 18:41, 15:50Z) vs 5 Shorts + 0 long-form planned-and-possible; long-form slots skipped (Speko under $1.50). Windsor action history: no failed upload_video; only thumbnail refusals (channel unverified). Usage-limit outage of Dec 20 is over (uploads resumed 15:50Z).
+- Speko $1.42 (floor: long-form 1.50 blocked, Shorts stop under 1.00): about 0.4 left for Shorts, roughly 15-20 Shorts. TOP-UP NEEDED.
+- Idea to test next: drop the 18:xx UTC (10:23 PT) slot (heater 22, Boxster-BMW 6) in favour of the 00-05 UTC window, if P-20261216-1 gets approved.
