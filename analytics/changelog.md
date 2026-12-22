@@ -86,3 +86,11 @@ Format: date | change | hypothesis | metric | baseline
 - Uploads: 5 in the 24 h to 11:00Z (05:46, 02:02, 23:45, 18:41, 15:50Z) vs 5 Shorts + 0 long-form planned-and-possible; long-form slots skipped (Speko under $1.50). Windsor action history: no failed upload_video; only thumbnail refusals (channel unverified). Usage-limit outage of Dec 20 is over (uploads resumed 15:50Z).
 - Speko $1.42 (floor: long-form 1.50 blocked, Shorts stop under 1.00): about 0.4 left for Shorts, roughly 15-20 Shorts. TOP-UP NEEDED.
 - Idea to test next: drop the 18:xx UTC (10:23 PT) slot (heater 22, Boxster-BMW 6) in favour of the 00-05 UTC window, if P-20261216-1 gets approved.
+
+## 2026-12-22
+- NO LIVE CHANGE. update_trigger not attempted (refused every time since Dec 10; 6 proposals still PENDING, none new, no duplicates). requests.md already holds 102 open topics, so none added. No retitles (earlier retitles moved nothing; no clearly weak video older than 48 h that a title would fix).
+- QUALITY CHECK (g2): Shorts older than 36 h: latest 10 median 95.5 views vs previous 10 median 64: rising, not falling. Last 6 Shorts vary (flooded road, Ferrari-GTI build, tire rotation, Stage 2 cost, check engine light, GTI-Boxster); no three-in-a-row sameness.
+- Evidence: the Oil Short (776) is a single outlier. The next consequence-hook Shorts are weak so far (Rotate Tires 4 at 12 h, Stage 2 5 at 17 h, Flooded Road 3 at 10 h, Ferrari-GTI build 5 at 10 h; all published 18-05 UTC). Check engine light 14 at 20 h. The consequence-hook PICK ORDER (Dec 21) is not confirmed; judge it at 24 h and 72 h.
+- Uploads: 5 Shorts in the last 24 h (15:43, 18:51, 23:42, 01:45, 05:47Z), 0 long-form (Speko under the $1.50 floor, last long-form 2026-12-18 21:42Z). No failed upload_video since 2026-12-11 04:10Z; 18 thumbnail refusals (channel unverified).
+- Speko: tool not connected in this run; the watchdog read $1.34 at 08:53Z (long-form blocked under $1.50; Shorts stop under $1.00, about 3 days at ~$0.12/day). Top-up needed.
+- Idea to test next: compare 12-17 UTC vs 00-05 UTC publish windows for the same hook type once the Rotate Tires, Flooded Road and Stage 2 Shorts reach 72 h; if both stay under 10, retire the consequence-hook PICK ORDER.
