@@ -94,3 +94,4 @@ Format: date | change | hypothesis | metric | baseline
 - Uploads: 5 Shorts in the last 24 h (15:43, 18:51, 23:42, 01:45, 05:47Z), 0 long-form (Speko under the $1.50 floor, last long-form 2026-12-18 21:42Z). No failed upload_video since 2026-12-11 04:10Z; 18 thumbnail refusals (channel unverified).
 - Speko: tool not connected in this run; the watchdog read $1.34 at 08:53Z (long-form blocked under $1.50; Shorts stop under $1.00, about 3 days at ~$0.12/day). Top-up needed.
 - Idea to test next: compare 12-17 UTC vs 00-05 UTC publish windows for the same hook type once the Rotate Tires, Flooded Road and Stage 2 Shorts reach 72 h; if both stay under 10, retire the consequence-hook PICK ORDER.
+- 2026-12-23 16:42Z analytics snapshot #47: 84 videos, 9,999 views; best mover A-or-B BMW Wagon vs Mustang Short +72 in 6 h.
