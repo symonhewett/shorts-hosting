@@ -95,3 +95,4 @@ Format: date | change | hypothesis | metric | baseline
 - Speko: tool not connected in this run; the watchdog read $1.34 at 08:53Z (long-form blocked under $1.50; Shorts stop under $1.00, about 3 days at ~$0.12/day). Top-up needed.
 - Idea to test next: compare 12-17 UTC vs 00-05 UTC publish windows for the same hook type once the Rotate Tires, Flooded Road and Stage 2 Shorts reach 72 h; if both stay under 10, retire the consequence-hook PICK ORDER.
 - 2026-12-23 16:42Z analytics snapshot #47: 84 videos, 9,999 views; best mover A-or-B BMW Wagon vs Mustang Short +72 in 6 h.
+- 2026-12-24 10:42Z analytics snapshot #49: 87 videos, 10,494 views; best mover A-or-B BMW Wagon vs Mustang Short +81 in 12 h; Engine Throws a Rod Short taking off (149 at 19 h).
