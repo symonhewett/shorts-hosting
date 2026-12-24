@@ -96,3 +96,10 @@ Format: date | change | hypothesis | metric | baseline
 - Idea to test next: compare 12-17 UTC vs 00-05 UTC publish windows for the same hook type once the Rotate Tires, Flooded Road and Stage 2 Shorts reach 72 h; if both stay under 10, retire the consequence-hook PICK ORDER.
 - 2026-12-23 16:42Z analytics snapshot #47: 84 videos, 9,999 views; best mover A-or-B BMW Wagon vs Mustang Short +72 in 6 h.
 - 2026-12-24 10:42Z analytics snapshot #49: 87 videos, 10,494 views; best mover A-or-B BMW Wagon vs Mustang Short +81 in 12 h; Engine Throws a Rod Short taking off (149 at 19 h).
+
+## 2026-12-24
+- NO LIVE CHANGE. update_trigger not attempted (refused every time since Dec 10; 6 proposals still PENDING, none new, no duplicates). requests.md already holds 100+ open topics, none added. No retitles (earlier retitles moved nothing).
+- BLOCKER: Speko balance $1.20 (auto top-up off). Long-form is blocked (floor $1.50; no long-form since 2026-12-18 21:42Z, 12 planned slots missed in 6 days). Shorts stop under $1.00, so about 1-2 more Shorts. Last two Shorts slots (05:23Z and earlier) ran 30-40 s without an upload. Top-up needed; all other tuning is moot until then.
+- QUALITY CHECK (g2): per insights 10:42Z: latest 10 Shorts median 80-95 views vs previous 10 median 47-64: rising, not falling. Variety fine.
+- Uploads (Windsor action history): Dec 23 = 4, Dec 24 (to 10:00Z) = 1 vs 5 Shorts + 0 long planned-and-possible. No failed upload_video since 2026-12-11 04:10Z (cap about 10 per rolling 24 h); 18 thumbnail refusals (channel unverified, owner must verify at youtube.com/verify).
+- Idea to test next: once credit is topped up, cut long-form to 1 a day (P-20261214-1) and drop the weakest Short slot (P-20261216-1); judge consequence/A-or-B hooks at 72 h.
