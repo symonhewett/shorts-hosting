@@ -80,3 +80,4 @@ Build each mechanism as real 3D parts with physically based materials: disc brak
 
 ## Gate additions (add to the polish gate)
 (P9) at least 60% of the screen time of an explainer is real 3D-rendered mechanism (lit, shadowed, reflective), not flat 2D drawings; (P10) every 3D scene has a changed camera angle or move, a coloured rim light and a reflective floor or backdrop; (P11) bloom and glow are subtle and metal reads as metal. Report these with the P1-P8 result.
+- Half-section cutaways (practice Dec 25): hatch cap plane with a discard-SDF for the voids, front face of the housing boxes invisible, BackSide interiors clipped by one plane plus a grey back plate (interiors never receive shadows); model a flame as a bore-shaped cylinder with a front ring, never a sphere surface; derive valve lift from the cam outline's support function; keep the engine about 80 percent of frame width and the floor visibly lighter than black.
