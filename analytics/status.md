@@ -1,13 +1,9 @@
 # Watchdog status
+Checked: 2026-12-26 08:53 UTC (00:53 PT)
 
-Checked: 2026-12-26 04:55 UTC (2026-12-25 20:55 PT)
-
-Overall: ROADBLOCK
-
-- Task health: PASS (with caveat). All 7 enabled tasks last_run SUCCEEDED, none suspended/ended (Shorts 01:23Z, long-form 02:51Z, comments 03:18Z, optimizer 11:37Z Dec 25, snapshots 04:41Z, trend scout 22:11Z, 3D practice 22:31Z). The long-form run (02:51Z) finished in 24 s = succeeded without making or uploading a video.
-- Uploads: FAIL. Last 24 h: 4 Shorts published (15:36Z, 18:43Z, 23:41Z Dec 25, 01:43Z Dec 26). Missing: Short slot 21:23 PT Dec 24 (expected ~05:40Z; nothing between 01:41Z and 15:36Z Dec 25; the same slot was also empty Dec 22-23), long-form 12:47 PT and 18:47 PT Dec 25 (runs succeeded in about 25 s with no upload). Last long-form published 2026-12-18 21:42Z (7 days ago). get_action_history: no failed upload_video since 2026-12-11; only old thumbnail refusals (channel not verified).
-- Credit: FAIL. Speko balance $1.09, auto top-up off. Long-form blocked (floor $1.50). Shorts stop under $1.00, so at most 1 more Short; effectively 0 days left.
-- Windsor/YouTube API quota: FAIL. get_data (comments) refused: "The daily YouTube API quota of Windsor.ai is used up. Google resets it at midnight Pacific Time." The 21:23 PT Short (05:23Z) may be refused until the reset (08:00Z).
-- Channel signals: PASS (partial). 95 of 95 videos public; no zero-view video older than 24 h; titles normal. Comment-reply check could not run (quota).
-- Repo: PASS. No MP4 in repo root; requests.md last changed 2026-12-25 17:43 PT.
-- Pending proposals: 6 (P-20261211-1, P-20261211-2, P-20261211-3, P-20261214-1, P-20261214-2, P-20261216-1). The owner can approve them in the chat session.
+1. Task health: PASS - all 7 enabled tasks fired on schedule, none failed or suspended. But the Shorts run of 21:23 PT (05:23Z) and the long-form runs of 12:47/18:47 PT (last 02:51Z) ended "succeeded" after only 24-30 s with no upload (early exit, probably a credit/pre-flight gate).
+2. Expected uploads: FAIL - Shorts 07:23, 10:23, 15:23, 17:23 slots published (07:36, 10:43, 15:41, 17:43 PT). Shorts 21:23 PT Dec 25 slot: no upload (run succeeded in 30 s). Long-form: 0 of 2 slots on Dec 25; last long-form published 2026-12-18 21:42Z (8 days ago). No refused uploads in get_action_history (no daily limit or quota errors; only thumbnail refusals, channel not verified).
+3. Credit: FAIL - Speko balance $1.09 (under $2.00). Long-form gate ($1.50) already blocks; Shorts stop at $1.00.
+4. Channel signals: PASS - all 95 videos public; newest uploads have views; no comment rows in the last 2 days; titles look normal.
+5. Repo: PASS - no MP4 in root; requests.md last changed 2026-12-25 17:43 PT.
+5b. Pending proposals: 6 (P-20261211-1, -2, -3, P-20261214-1, -2, P-20261216-1).
