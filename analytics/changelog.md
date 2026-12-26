@@ -103,3 +103,10 @@ Format: date | change | hypothesis | metric | baseline
 - QUALITY CHECK (g2): per insights 10:42Z: latest 10 Shorts median 80-95 views vs previous 10 median 47-64: rising, not falling. Variety fine.
 - Uploads (Windsor action history): Dec 23 = 4, Dec 24 (to 10:00Z) = 1 vs 5 Shorts + 0 long planned-and-possible. No failed upload_video since 2026-12-11 04:10Z (cap about 10 per rolling 24 h); 18 thumbnail refusals (channel unverified, owner must verify at youtube.com/verify).
 - Idea to test next: once credit is topped up, cut long-form to 1 a day (P-20261214-1) and drop the weakest Short slot (P-20261216-1); judge consequence/A-or-B hooks at 72 h.
+
+## 2026-12-26
+- NO LIVE CHANGE. update_trigger not attempted (refused every time since Dec 10; 6 proposals still PENDING, none new, no duplicates). requests.md holds 141 open topics, none added. No retitles (earlier retitles moved nothing).
+- BLOCKER: Speko balance $1.09 (auto top-up off), $0.09 above the $1.00 Shorts floor. Long-form blocked since Dec 18 (floor $1.50). Last upload 2026-12-26 01:42Z; the 05:23Z Shorts slot ran about 30 s with no upload. Top-up needed; tuning is moot until then.
+- Evidence: 95 videos, 11.5k views. Shorts 23:3x-23:4x UTC (15:23 PT slot) again weakest: Golf GTI vs Accord 3, Warped Rotors 31, Premium Gas 6, Gas+Brake 3. 18:4x UTC slot 50-84. Best recent start: Warm-Up myth Short 119 at 9 h. Uploads in the last 24 h: 3 Shorts (15:36, 23:41, 01:42Z), 0 long-form. No failed upload_video since 2026-12-11; 16 thumbnail refusals (channel unverified).
+- QUALITY CHECK (g2): last 10 Shorts median above previous 10 (not falling); last 6 vary in topic and hook.
+- Idea to test next: if P-20261216-1 is approved, drop the 15:23 PT slot; judge consequence/myth hooks ("Do You Really Need...?", "What Happens If...") at 24 h.
