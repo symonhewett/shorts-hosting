@@ -1,10 +1,10 @@
-# Watchdog status (2026-12-27 08:53 PT / 16:53 UTC)
+# Watchdog status - 2026-12-27 12:53 PST (20:53 UTC)
 
 Overall: ROADBLOCK
 
-1. Scheduled tasks: PASS. All 7 enabled tasks last_run SUCCEEDED (or current run pending), none suspended or ended unexpectedly. Shorts last fired 15:23Z (ran 31 min, uploaded); long-form last fired 02:51Z and finished in 20 s (skipped, no upload).
-2. Expected uploads: FAIL. 3 uploads in the last 24 h (Dec 26 18:42Z, 23:45Z; Dec 27 15:54Z) versus 7 planned. Missing: Shorts 17:23 PT (01:23Z) and 21:23 PT (05:23Z); long-form 12:47 PT and 18:47 PT Dec 26. No long-form since 2026-12-18 (9 days). get_action_history: 0 failed upload_video; only failures are custom thumbnails (channel not verified). Runs skip before upload (credit gate), not YouTube refusals.
-3. Speko credit: FAIL. Balance $1.04 (auto top-up off). Shorts stop at $1.00, long-form at $1.50 (long-form blocked). About 0.5 day of Shorts left at most.
-4. Channel signals: PASS. 99 videos all public, no zero-view videos older than 24 h, titles normal. Comment-reply check inconclusive: Windsor returns no comment rows for Dec 24-27.
-5. Repo: PASS. No MP4 in repo root; requests.md changed today.
-5b. Pending proposals: 6 PENDING (P-20261211-1, -2, -3; P-20261214-1, -2; P-20261216-1).
+1. Scheduled tasks: PASS. All 7 enabled tasks (Shorts, long-form, comments, snapshots, trend scout, optimizer, watchdog, 3D practice) have no suspension; last runs succeeded. Long-form run at 12:51 PST succeeded in 17 s without an upload.
+2. Uploads: FAIL. Last 24 h: only 2 Shorts since Dec 26 23:45Z (Dec 27 07:54 and 10:40 PST ok). Missed: Dec 26 17:23 and 21:23 Shorts slots, Dec 26 18:47 long-form. No long-form published since Dec 18 (5:22). get_action_history shows no failed upload_video, so runs skipped (likely Speko credit gate), not refused by YouTube. 21:23 slot also missing on Dec 23-26.
+3. Speko credit: FAIL. $1.02 (limit $2.00; long-form stops <$1.50, Shorts stop <$1.00). Auto top-up off.
+4. Channel signals: PASS. 100/100 videos public, no zero-view videos older than 24 h, no unanswered comments in Windsor (no comments in last 3 days). Thumbnail updates refused (channel unverified), known.
+5. Repo: PASS. No leftover MP4s; requests.md updated Dec 27 07:54 PST.
+5b. Pending proposals: 6 PENDING (P-20261211-1/-2/-3, P-20261214-1/-2, P-20261216-1).
