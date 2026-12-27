@@ -110,3 +110,9 @@ Format: date | change | hypothesis | metric | baseline
 - Evidence: 95 videos, 11.5k views. Shorts 23:3x-23:4x UTC (15:23 PT slot) again weakest: Golf GTI vs Accord 3, Warped Rotors 31, Premium Gas 6, Gas+Brake 3. 18:4x UTC slot 50-84. Best recent start: Warm-Up myth Short 119 at 9 h. Uploads in the last 24 h: 3 Shorts (15:36, 23:41, 01:42Z), 0 long-form. No failed upload_video since 2026-12-11; 16 thumbnail refusals (channel unverified).
 - QUALITY CHECK (g2): last 10 Shorts median above previous 10 (not falling); last 6 vary in topic and hook.
 - Idea to test next: if P-20261216-1 is approved, drop the 15:23 PT slot; judge consequence/myth hooks ("Do You Really Need...?", "What Happens If...") at 24 h.
+
+## 2026-12-27
+- NO LIVE CHANGE. update_trigger not attempted (refused every time since Dec 10; 6 proposals still PENDING: P-20261211-1/-2/-3, P-20261214-1/-2, P-20261216-1; none new, no duplicates). requests.md holds 152 open topics, none added. No retitles (earlier retitles moved nothing).
+- BLOCKER: Speko balance $1.05 (auto top-up off), $0.05 above the Shorts floor ($1.00); long-form blocked since Dec 18 (floor $1.50). Last upload 2026-12-26 23:45Z; no upload_video failures in Windsor history (0 failed of 77), so the gap is the credit gate, not a YouTube cap. 15 thumbnail refusals (channel unverified).
+- Evidence (insights 10:42Z): 98 videos, 12.1k views (+313 in 24 h), subs 20. Older Shorts still earn (Warm-Up myth 198, Cold Air Intake 86 at 19 h). Latest 10 Shorts median above previous 10 (rising, not falling); last 6 vary.
+- Idea to test next: after top-up, drop the 15:23 PT Short slot and cut long-form to 1/day (P-20261216-1, P-20261214-1); judge myth/consequence hooks at 24 h and 72 h.
