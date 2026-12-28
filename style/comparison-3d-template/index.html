@@ -1,0 +1,30 @@
+<!doctype html><meta charset="utf-8">
+<style>
+@font-face{font-family:Inter;src:url(/fonts/Inter-800.ttf);font-weight:800}
+@font-face{font-family:Inter;src:url(/fonts/Inter-700.ttf);font-weight:700}
+html,body{margin:0;background:#000;overflow:hidden}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Inter,sans-serif;font-weight:800;will-change:transform}
+canvas{position:absolute;left:0;top:0}
+.abs{position:absolute;white-space:nowrap}
+#world{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:540px 960px}
+.blab{position:absolute;font-size:68px;color:#071046;letter-spacing:-1px;line-height:84px;height:84px;text-align:right}
+.bname{position:absolute;font-size:72px;color:#fff;line-height:84px;height:84px;text-align:right;text-shadow:0 4px 0 rgba(0,0,40,.55),0 0 18px rgba(0,0,60,.5)}
+#chip{left:0;width:1080px;top:246px;text-align:center}
+#chip span{display:inline-block;background:#ffd400;color:#0a1450;font-size:78px;line-height:88px;padding:0 30px;border-radius:22px;box-shadow:0 8px 0 #b38f00,0 14px 30px rgba(0,0,40,.45)}
+#score{left:0;width:1080px;top:142px;text-align:center}
+#score .p{display:inline-block;background:rgba(6,14,70,.88);border:4px solid rgba(255,255,255,.35);border-radius:26px;font-size:76px;line-height:80px;padding:0 28px;color:#fff;box-shadow:0 10px 26px rgba(0,0,40,.45)}
+#score b{display:inline-block;min-width:60px;transform-origin:50% 60%}
+#cap{left:0;width:1080px;top:990px;text-align:center}
+#cap .p{display:inline-block;background:rgba(6,14,70,.86);border-radius:22px;padding:0 28px;font-size:80px;line-height:92px;color:#fff;border:3px solid rgba(255,255,255,.25)}
+#cap .w{display:inline-block;transform-origin:50% 70%}
+.plus{font-size:130px;line-height:130px;-webkit-text-stroke:10px #071046;paint-order:stroke fill;text-align:center;width:300px}
+#foot{left:0;width:1080px;top:1868px;text-align:center;font-size:22px;font-weight:700;color:rgba(255,255,255,.8)}
+#flash{position:absolute;left:0;top:0;width:1080px;height:1920px;background:#fff;opacity:0;pointer-events:none}
+</style>
+<div id="stage"><canvas id="c" width="1080" height="1920"></canvas>
+<div id="world"></div>
+<div id="score" class="abs"></div><div id="chip" class="abs"></div><div id="cap" class="abs"></div>
+<div id="foot" class="abs">Dramatization on paper. Estimates; figures vary by trim, year and region. Animations simplified.</div>
+<div id="flash"></div></div>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<script type="module" src="/main.js"></script>
