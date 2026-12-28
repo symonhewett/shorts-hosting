@@ -116,3 +116,9 @@ Format: date | change | hypothesis | metric | baseline
 - BLOCKER: Speko balance $1.05 (auto top-up off), $0.05 above the Shorts floor ($1.00); long-form blocked since Dec 18 (floor $1.50). Last upload 2026-12-26 23:45Z; no upload_video failures in Windsor history (0 failed of 77), so the gap is the credit gate, not a YouTube cap. 15 thumbnail refusals (channel unverified).
 - Evidence (insights 10:42Z): 98 videos, 12.1k views (+313 in 24 h), subs 20. Older Shorts still earn (Warm-Up myth 198, Cold Air Intake 86 at 19 h). Latest 10 Shorts median above previous 10 (rising, not falling); last 6 vary.
 - Idea to test next: after top-up, drop the 15:23 PT Short slot and cut long-form to 1/day (P-20261216-1, P-20261214-1); judge myth/consequence hooks at 24 h and 72 h.
+
+## 2026-12-28
+- NO LIVE CHANGE. update_trigger not attempted (refused every time since Dec 10; 6 proposals still PENDING: P-20261211-1/-2/-3, P-20261214-1/-2, P-20261216-1; none new). requests.md already holds 150+ open topics, none added. No retitles.
+- BLOCKER: Speko balance $1.02 (auto top-up off), $0.02 above the Shorts floor; long-form blocked since Dec 18 (floor $1.50). Last upload 2026-12-27 18:40Z; no new video in 16+ h. Top-up needed; tuning is moot until then.
+- Evidence (insights 10:42Z): 100 videos, 12.7k views, subs 20. Pothole "What Happens" Short 247 at 19 h (4th What-Happens take-off); 15:23 PT slot again weakest. Latest 10 Shorts above previous 10; variety fine.
+- Idea to test next: after top-up, apply P-20261216-1 (drop 15:23 PT) and P-20261214-1 (1 long-form/day); lean on "What Happens If..." everyday-consequence hooks.
