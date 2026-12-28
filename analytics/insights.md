@@ -1,11 +1,11 @@
 # Channel insights (auto-generated, overwritten each run)
-Updated: 2026-12-28 10:42 UTC | Previous snapshot 12-27 16:41 (18 h gap); 61 snapshots in history, 100 rows per snapshot.
-Channel: 100 videos (84 Shorts, 16 long), 12,739 lifetime views (+457 since previous snapshot by video sum, +285 over 24 h for videos with a 24 h baseline). Subscribers 20 (flat; 30 d: +23 / -3, no gain since 12-23). Windsor data is cached; analytics rows lag about 3 d.
-Traffic (30 d to 12-25, 11.6k views): Shorts feed 73%, search 17%, subscribers 5%, channel page 2%, other YouTube pages 1.4%, related 1.3%. Feed is bursty, search steady; audience is mostly new viewers.
-Output note: uploads have stalled since about 12-27 18:40 UTC (watchdog: Speko credit near the Shorts cut-off); no new video in the last 16 h.
+Updated: 2026-12-28 16:42 UTC | Previous snapshot 10:42 (6 h gap); 62 snapshots in history, 100-101 rows per snapshot. Comparison tables below carried from the 10:42 run (only +118 views since; no group conclusion changed).
+Channel: 101 videos (85 Shorts, 16 long), 12,857 lifetime views (+118 since previous snapshot by video sum). Subscribers 20 (flat; 30 d: +23 / -3, no gain since 12-23). Windsor data is cached; analytics rows lag about 3 d.
+Traffic (30 d to 12-28, 11.6k views): Shorts feed 72%, search 17%, subscribers 5%, channel page 2%, other YT pages 1.4%, related 1.3%. Feed is bursty, search steady; audience is mostly new viewers.
+Output note: one new Short since the last run ("Can One Hybrid SUV Really Drive 1,035 Miles?", 4 views, too young to judge). Judge a Short after 24 h.
 
 ## Movement
-- Best mover: "What Happens When You Hit a Pothole at 40 MPH?" 247 at 19 h (posted 12-27 15:54 UTC), about 4x a typical Short at 24 h (median 34).
+- Best mover: "What Happens When You Hit a Pothole at 40 MPH?" +87 in 6 h to 338 at about 25 h (posted 12-27 15:54 UTC), roughly 10x a typical Short at 24 h (median 34). Everything else moved under +12.
 - "Do You Really Need to Warm Up Your Car in Winter?" +91 to 312 at 57 h (still top by views/day); "Is a $700 Tune Worth It on a Golf GTI?" 110 at 16 h (good); Cold Air Intakes +43 to 145 at 43 h.
 - Weak: "$18K GTI vs $200K McLaren 720S" 25 at 35 h; "$18K GTI vs $3K Accord A-or-B" 21 at 59 h (both posted 23:4x UTC).
 - Take-offs so far: Oil 884, BMW Wagon A-or-B 470, Rod 409, Warm-Up 312, Pothole 247, Steering Wheel 179. Common thread: an everyday-driver consequence, myth or symptom the viewer has met, plain-words question, verdict early. Pothole is the 4th "What Happens" take-off.
