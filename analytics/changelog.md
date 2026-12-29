@@ -122,3 +122,10 @@ Format: date | change | hypothesis | metric | baseline
 - BLOCKER: Speko balance $1.02 (auto top-up off), $0.02 above the Shorts floor; long-form blocked since Dec 18 (floor $1.50). Last upload 2026-12-27 18:40Z; no new video in 16+ h. Top-up needed; tuning is moot until then.
 - Evidence (insights 10:42Z): 100 videos, 12.7k views, subs 20. Pothole "What Happens" Short 247 at 19 h (4th What-Happens take-off); 15:23 PT slot again weakest. Latest 10 Shorts above previous 10; variety fine.
 - Idea to test next: after top-up, apply P-20261216-1 (drop 15:23 PT) and P-20261214-1 (1 long-form/day); lean on "What Happens If..." everyday-consequence hooks.
+
+## 2026-12-29
+- NO LIVE CHANGE. update_trigger not attempted (refused every time since Dec 10; 6 proposals still PENDING: P-20261211-1/-2/-3, P-20261214-1/-2, P-20261216-1; none new). requests.md already holds 230+ lines, none added. No retitles.
+- BLOCKER: Speko balance $0.9978, now UNDER the $1.00 Shorts floor (long-form floor $1.50, blocked since Dec 18); auto top-up off. Shorts and long-form runs exit at the credit gate, no uploads since 2026-12-28 18:53Z. No failed upload_video in Windsor history (the cause is credit, not a YouTube cap). Top-up needed; all other tuning is moot until then.
+- Evidence (insights 10:42Z): 102 videos, 13.1k views (+322 in 24 h), subs 20 (1 gained since Dec 18). Shorts feed 72% of views. Pothole What-Happens Short 453 at 43 h is the best of the last 10 days.
+- QUALITY CHECK (g2): latest 10 Shorts median 166 vs previous 10 median 59: rising, not falling; last 6 vary.
+- Idea to test next: after top-up, apply P-20261216-1 and P-20261214-1, and close Shorts with a line pointing to the matching Explained video (only subscriber source).
