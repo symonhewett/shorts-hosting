@@ -1,11 +1,11 @@
 # Channel insights (auto-generated, overwritten each run)
-Updated: 2026-12-30 16:42 UTC | Previous snapshot 12-30 10:42 (6 h gap); 69 snapshots in history, 102 rows per snapshot.
-Channel: 102 videos (86 Shorts, 16 long), 13,309 lifetime views (+30 in 6 h, +169 in 24 h). Subscribers 20 (unchanged; 0 net gain since 12-23, 5 gained in the 12-18..12-27 window). No new videos (last upload 12-28 18:53 UTC; uploads blocked by Speko credit under the floor, see status.md).
-Analytics rows returned through 12-27. Traffic (30 d, n=12.7K views): Shorts feed 72%, search 19%, subscribers 5%, channel page 2%, other pages 1%, suggested 1%. Channel views 250-1,000/day, ~400-650/day lately with no new uploads.
+Updated: 2026-12-30 22:42 UTC | Previous snapshot 12-30 16:42 (6 h gap); 70 snapshots in history, 102 rows per snapshot. Windsor YouTube API quota was exhausted this run: avg view %, subs and traffic columns carried forward from the last snapshot; comparisons below are the 16:42 run's, re-checked only for views.
+Channel: 102 videos (86 Shorts, 16 long), 13,329 lifetime views (+20 in 6 h, +107 in 24 h, down from +169). Subscribers 20 (last known). No new videos (last upload 12-28 18:53 UTC; uploads blocked by Speko credit under the floor, see status.md). Daily views are decaying with no uploads.
+Traffic (last known, 30 d): Shorts feed 72%, search 19%, subscribers 5%, channel page 2%, other 2%. Not refreshed this run (API quota).
 
 ## Movement
-- Best mover: Hybrid SUV 1,035 Miles Short +7 in 6 h, +42 in 24 h (95 at 49 h). Then $700 Tune GTI +31 in 24 h (202 at 70 h), Pothole +22 in 24 h (475 at 73 h, still fastest per day).
-- No sudden jumps this run; all movers are small (under 50 views/day). Earlier take-offs (400+ views): Oil 885, Airbag 555, Clutch 477, Pothole 475, Rod 418. Common thread: everyday-driver consequence or myth in plain words, verdict in the first seconds; none are niche supercar comparisons.
+- Best mover: Pothole +17 in 24 h (477 at 79 h, still fastest per day at ~145/day); Hybrid SUV 1,035 Miles +17 (94 at 55 h); $700 Tune GTI +10 (205 at 76 h); 4 GTI Mods Ranked +10 (185 at 141 h).
+- No sudden jumps this run; all movers under 20 views/day. Earlier take-offs (400+ views): Oil 885, Airbag 555, Clutch 477, Pothole 477, Rod 418. Common thread: everyday-driver consequence or myth in plain words, verdict in the first seconds.
 
 ## Top 5 by views (age h)
 1. Engine Layouts Explained (long) 1,301 (493)  2. Oil NEVER Change 885 (231)  3. Manual Transmission Explained 695 (492)  4. Airbag No Crash 555 (423)  5. Clutch 477 (433)
