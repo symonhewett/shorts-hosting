@@ -1,18 +1,18 @@
 # Channel insights (auto-generated, overwritten each run)
-Updated: 2026-12-29 22:42 UTC | Previous snapshot 12-29 16:42 (6 h gap); 66 snapshots in history, 102 rows per snapshot.
-Channel: 102 videos (86 Shorts, 16 long), 13,222 lifetime views (+47 in 6 h, +242 in 24 h). Subscribers 20 (unchanged; last gain 12-23, 0 net since 12-17). No new videos since the last run (last upload 12-28 18:53 UTC; uploads blocked by low Speko credit per status.md), so growth is only older videos.
-Traffic (30 d, ~12.1k views): Shorts feed 72%, search 18%, subscribers 5%, channel page 2%, other YT pages 1.4%, related 1.2%. Daily views flat at 400-1,000 since 12-20. Analytics rows lag ~2 d.
+Updated: 2026-12-30 04:42 UTC | Previous snapshot 12-29 22:42 (6 h gap); 67 snapshots in history, 102 rows per snapshot.
+Channel: 102 videos (86 Shorts, 16 long), 13,262 lifetime views (+40 in 6 h, +282 in 24 h). Subscribers 20 (last known; unchanged). No new videos (last upload 12-28 18:53 UTC; uploads blocked by low Speko credit per status.md).
+Data gap: Windsor's daily YouTube API quota was used up, so this run has no analytics rows (traffic sources, retention, subs). Avg view % and subs columns are carried forward from 12-29 22:42. Last traffic split (30 d): Shorts feed 72%, search 18%, subscribers 5%.
 
 ## Movement
-- Best mover: "What Happens When You Hit a Pothole at 40 MPH?" +75 in 24 h but only +3 in 6 h, now 460 at 55 h: the take-off is over.
-- "Is a $700 Tune Worth It on a Golf GTI?" +54 in 24 h, 195 at 52 h. "Can One Hybrid SUV Really Drive 1,035 Miles?" +20 in 6 h, 77 at 31 h (still moving).
-- Newest "$8K BMW Wagon vs $3K Accord: A or B?" 32 at 28 h (6 h views 9, below the Short median of 11.5): weak, as expected for the cheap-car A-or-B.
-- Take-offs (400+ views): Oil 885, BMW Wagon A-or-B 470, Rod 418, Pothole 460, Warm-Up 313+. Common thread: an everyday-driver consequence or myth in plain words, verdict in the first seconds, not a niche supercar comparison.
+- Best mover: Pothole Short +84 in 24 h, 469 at 61 h (+9 in 6 h): still ~3.5/h, slowing. Fastest per day of all videos (185 views/day).
+- "Is a $700 Tune Worth It on a Golf GTI?" +57 in 24 h, 198 at 58 h. "Can One Hybrid SUV Really Drive 1,035 Miles?" +48 in 24 h, 87 at 37 h (+10 in 6 h, still moving).
+- "$8K BMW Wagon vs $3K Accord: A or B?" 34 at 34 h (+25 in 24 h): weak, as expected for the cheap-car A-or-B.
+- Take-offs (400+ views): Oil 885, BMW Wagon A-or-B 470, Rod 418, Pothole 469, Warm-Up 313+. Common thread: an everyday-driver consequence or myth in plain words, verdict in the first seconds, not a niche supercar comparison.
 
 ## Top 5 by views (age h)
-1. Engine Layouts Explained (long) 1,299 (475)  2. Oil NEVER Change 885 (213)  3. Manual Transmission Explained 695 (474)  4. Airbag No Crash 555 (405)  5. Clutch 477 (415)
+1. Engine Layouts Explained (long) 1,299 (481)  2. Oil NEVER Change 885 (213)  3. Manual Transmission Explained 695 (474)  4. Airbag No Crash 555 (405)  5. Clutch 477 (415)
 ## Top 5 by views/day (age >= 24 h)
-1. Pothole 201 (55 h)  2. Oil 100 (213 h)  3. $700 Tune GTI 90 (52 h)  4. Warm-Up Myth 81 (93 h)  5. $8K Wagon or $30K Mustang A or B 68 (165 h)
+1. Pothole 185 (61 h)  2. Oil 100 (213 h)  3. $700 Tune GTI 82 (58 h)  4. Warm-Up Myth 81 (93 h)  5. $8K Wagon or $30K Mustang A or B 68 (165 h)
 
 ## Comparisons (age >= 24 h, n=102; medians; under 5 per group or under ~100 views per video = noise)
 - Age curve (median views at ~6/24/72 h): Shorts 11.5 / 37.5 / 61.5 (n=72/80/74); long 2 / 9 / 18.5 (n=15/15/14). Shorts earn mostly in day one; long-form creeps.
