@@ -129,3 +129,9 @@ Format: date | change | hypothesis | metric | baseline
 - Evidence (insights 10:42Z): 102 videos, 13.1k views (+322 in 24 h), subs 20 (1 gained since Dec 18). Shorts feed 72% of views. Pothole What-Happens Short 453 at 43 h is the best of the last 10 days.
 - QUALITY CHECK (g2): latest 10 Shorts median 166 vs previous 10 median 59: rising, not falling; last 6 vary.
 - Idea to test next: after top-up, apply P-20261216-1 and P-20261214-1, and close Shorts with a line pointing to the matching Explained video (only subscriber source).
+
+## 2026-12-30
+- NO LIVE CHANGE. update_trigger not attempted (refused every time since Dec 10; 6 proposals still PENDING: P-20261211-1/-2/-3, P-20261214-1/-2, P-20261216-1; none new). requests.md holds 180+ open lines, none added. No retitles.
+- BLOCKER: Speko balance $0.9978 (auto top-up off), under the $1.00 Shorts floor and $1.50 long-form floor. No uploads since 2026-12-28 18:53Z (about 40 h). Cause is credit, not a YouTube cap. Top-up needed; tuning is moot until then.
+- Evidence (insights 10:42Z): 102 videos, 13.3k views (+139 in 24 h), subs 20, Shorts feed 72% of views.
+- Idea to test next: after top-up, apply P-20261216-1 and P-20261214-1; close Shorts with a pointer to the matching Explained video.
