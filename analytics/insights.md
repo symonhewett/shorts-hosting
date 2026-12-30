@@ -1,18 +1,17 @@
 # Channel insights (auto-generated, overwritten each run)
-Updated: 2026-12-30 04:42 UTC | Previous snapshot 12-29 22:42 (6 h gap); 67 snapshots in history, 102 rows per snapshot.
-Channel: 102 videos (86 Shorts, 16 long), 13,262 lifetime views (+40 in 6 h, +282 in 24 h). Subscribers 20 (last known; unchanged). No new videos (last upload 12-28 18:53 UTC; uploads blocked by low Speko credit per status.md).
-Data gap: Windsor's daily YouTube API quota was used up, so this run has no analytics rows (traffic sources, retention, subs). Avg view % and subs columns are carried forward from 12-29 22:42. Last traffic split (30 d): Shorts feed 72%, search 18%, subscribers 5%.
+Updated: 2026-12-30 10:42 UTC | Previous snapshot 12-30 04:41 (6 h gap); 68 snapshots in history, 102 rows per snapshot.
+Channel: 102 videos (86 Shorts, 16 long), 13,279 lifetime views (+17 in 6 h, +139 in 24 h). Subscribers 20 (unchanged; 0 net in the last 10 days of data). No new videos (last upload 12-28 18:53 UTC; uploads blocked by low Speko credit per status.md).
+Analytics rows returned this run (through 12-27). Traffic (30 d, n=12.7K views): Shorts feed 72%, search 19%, subscribers 5%, channel page 2%, suggested 1%. Channel views have run 250-1,300/day; ~500-600/day lately with no new uploads.
 
 ## Movement
-- Best mover: Pothole Short +84 in 24 h, 469 at 61 h (+9 in 6 h): still ~3.5/h, slowing. Fastest per day of all videos (185 views/day).
-- "Is a $700 Tune Worth It on a Golf GTI?" +57 in 24 h, 198 at 58 h. "Can One Hybrid SUV Really Drive 1,035 Miles?" +48 in 24 h, 87 at 37 h (+10 in 6 h, still moving).
-- "$8K BMW Wagon vs $3K Accord: A or B?" 34 at 34 h (+25 in 24 h): weak, as expected for the cheap-car A-or-B.
-- Take-offs (400+ views): Oil 885, BMW Wagon A-or-B 470, Rod 418, Pothole 469, Warm-Up 313+. Common thread: an everyday-driver consequence or myth in plain words, verdict in the first seconds, not a niche supercar comparison.
+- Slow overnight: only 17 views in 6 h. Best mover: Pothole Short +19 in 24 h (472 at 67 h, +3 in 6 h) and still fastest per day (170/day).
+- $700 Tune GTI +28 in 24 h (199 at 64 h); Hybrid SUV 1,035 Miles +35 in 24 h (88 at 43 h); 4 Golf GTI Mods Ranked +10 (184).
+- No sudden jumps this run. Earlier take-offs (400+ views): Oil 885, Airbag 555, Rod 418, Pothole 472, Warm-Up 316. Common thread: an everyday-driver consequence or myth in plain words, verdict in the first seconds, not a niche supercar comparison.
 
 ## Top 5 by views (age h)
-1. Engine Layouts Explained (long) 1,299 (481)  2. Oil NEVER Change 885 (213)  3. Manual Transmission Explained 695 (474)  4. Airbag No Crash 555 (405)  5. Clutch 477 (415)
+1. Engine Layouts Explained (long) 1,299 (487)  2. Oil NEVER Change 885 (225)  3. Manual Transmission Explained 695 (486)  4. Airbag No Crash 555 (417)  5. Clutch 477 (427)
 ## Top 5 by views/day (age >= 24 h)
-1. Pothole 185 (61 h)  2. Oil 100 (213 h)  3. $700 Tune GTI 82 (58 h)  4. Warm-Up Myth 81 (93 h)  5. $8K Wagon or $30K Mustang A or B 68 (165 h)
+1. Pothole 170 (67 h)  2. Oil 95 (225 h)  3. $700 Tune GTI 75 (64 h)  4. Warm-Up Myth 72 (105 h)  5. Engine Layouts Explained (long) 64 (487 h)
 
 ## Comparisons (age >= 24 h, n=102; medians; under 5 per group or under ~100 views per video = noise)
 - Age curve (median views at ~6/24/72 h): Shorts 11.5 / 37.5 / 61.5 (n=72/80/74); long 2 / 9 / 18.5 (n=15/15/14). Shorts earn mostly in day one; long-form creeps.
@@ -24,7 +23,7 @@ Data gap: Windsor's daily YouTube API quota was used up, so this run has no anal
 - Avg view % (Shorts): 50-70% n=35 median 96 views; 70%+ n=30 median 63; under 50% n=17 median 34. Retention under 50% marks a weak Short; above 70% does not mean more reach (loops, small samples).
 - Subs per 1,000 views: Shorts 1.1 (12 subs), long 3.2 (7). Only Manual Transmission (6) and Engine Layouts (4) stand out; take-off myth Shorts earn 0. Subscribers come from broad "<System> Explained" videos.
 - Car featured: Mustang n=9 median 161, GTI n=10 105, BMW n=6 131, Accord n=6 73, Boxster n=5 37, Ferrari n=4 79 (Boxster/Ferrari/Lambo/McLaren low, but these are mostly the A-or-B and supercar titles, so topic-confounded; no car effect on its own).
-- Last 10 Shorts median 119 vs previous 10 median 65: rising on the What-Happens/myth mix.
+- Last 10 Shorts median 126 vs previous 10 median 66: rising on the What-Happens/myth mix.
 
 ## Do more of
 - Consequence, myth and symptom hooks ("What Happens If/When ...", "Do You Really Need ...?", "Why Does My Car <symptom>?") on things every driver meets; verdict in 3 s.
