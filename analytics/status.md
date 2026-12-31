@@ -1,8 +1,8 @@
-# Watchdog status — 2026-12-31 00:53 PT (2026-12-31 08:53 UTC)
+# Watchdog status 2026-12-31 12:53Z (04:53 PT)
 
-1. Scheduled tasks: PASS on run status (all 8 enabled, none failed/suspended/ended). But Shorts (last 05:23Z) and long-form (last 02:51Z) runs finish in ~20 s: they exit at the credit gate without uploading.
-2. Uploads: FAIL. Newest video published 2026-12-28 18:53Z (~62 h ago). All Shorts slots since 17:23 PT Dec 28 and long-form slots 12:47/18:47 PT Dec 29-30 missed; runs SUCCEEDED without an upload. get_action_history: no upload_video since Dec 28 18:52Z, no refused upload (no daily-limit/quota error).
-3. Speko credit: FAIL. $0.9978, auto top-up off. Below Shorts floor ($1.00) and long-form floor ($1.50). Nothing publishes until topped up.
-4. Channel signals: PASS. Recent uploads public, no private lock seen; no new videos so no view-drop check possible.
-5. Repo: PASS. No MP4 in repo root; requests.md changed 2026-12-30.
-5b. Pending proposals: 6 (P-20261211-1, -2, -3, P-20261214-1, -2, P-20261216-1).
+1. Scheduled tasks: FAIL - Shorts/long-form/comments/optimizer/scout/snapshots/3D practice all enabled, none failed or suspended, but Shorts run 05:23Z and long-form run 02:51Z "succeeded" in under 25 s with no upload.
+2. Uploads: FAIL - newest upload 2026-12-28 18:53Z. No upload on Dec 29, 30 (about 14 slots missed). No refused upload_video in action history; runs ended early (credit gate).
+3. Speko credit: FAIL - $0.998 (below the $1.00 Shorts stop and $1.50 long-form stop); auto top-up off.
+4. Channel signals: PASS - all 102 videos public; no comment rows returned for Dec 28-31; Dec 28 videos 39 and 96 views.
+5. Repo: PASS - no leftover MP4 in root; requests.md updated Dec 31 02:13 PT.
+5b. Pending proposals: 6 (P-20261211-1/-2/-3, P-20261214-1/-2, P-20261216-1).
