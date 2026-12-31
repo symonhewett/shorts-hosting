@@ -1,11 +1,11 @@
 # Channel insights (auto-generated, overwritten each run)
-Updated: 2026-12-30 22:42 UTC | Previous snapshot 12-30 16:42 (6 h gap); 70 snapshots in history, 102 rows per snapshot. Windsor YouTube API quota was exhausted this run: avg view %, subs and traffic columns carried forward from the last snapshot; comparisons below are the 16:42 run's, re-checked only for views.
-Channel: 102 videos (86 Shorts, 16 long), 13,329 lifetime views (+20 in 6 h, +107 in 24 h, down from +169). Subscribers 20 (last known). No new videos (last upload 12-28 18:53 UTC; uploads blocked by Speko credit under the floor, see status.md). Daily views are decaying with no uploads.
+Updated: 2026-12-31 04:42 UTC | Previous snapshot 12-30 22:42 (6 h gap); 71 snapshots in history, 102 rows per snapshot. Windsor YouTube API quota exhausted again (resets midnight PT): avg view %, subs and traffic columns carried forward; comparisons below are from the last full run, re-checked only for views.
+Channel: 102 videos (86 Shorts, 16 long), 13,347 lifetime views (+18 in 6 h, +85 in 24 h, down from +107). Subscribers 20 (last known). No new videos (uploads blocked by Speko credit under the floor, see status.md). Daily views keep decaying with no uploads.
 Traffic (last known, 30 d): Shorts feed 72%, search 19%, subscribers 5%, channel page 2%, other 2%. Not refreshed this run (API quota).
 
 ## Movement
-- Best mover: Pothole +17 in 24 h (477 at 79 h, still fastest per day at ~145/day); Hybrid SUV 1,035 Miles +17 (94 at 55 h); $700 Tune GTI +10 (205 at 76 h); 4 GTI Mods Ranked +10 (185 at 141 h).
-- No sudden jumps this run; all movers under 20 views/day. Earlier take-offs (400+ views): Oil 885, Airbag 555, Clutch 477, Pothole 477, Rod 418. Common thread: everyday-driver consequence or myth in plain words, verdict in the first seconds.
+- Best mover (24 h): Pothole +9, $700 Tune GTI +9, Hybrid SUV 1,035 Miles +9; nothing above 10 views/day. Pothole still leads in views/day.
+- No sudden jumps this run (still true); all movers under 20 views/day. Earlier take-offs (400+ views): Oil 885, Airbag 555, Clutch 477, Pothole 477, Rod 418. Common thread: everyday-driver consequence or myth in plain words, verdict in the first seconds.
 
 ## Top 5 by views (age h)
 1. Engine Layouts Explained (long) 1,301 (493)  2. Oil NEVER Change 885 (231)  3. Manual Transmission Explained 695 (492)  4. Airbag No Crash 555 (423)  5. Clutch 477 (433)
