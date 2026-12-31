@@ -1,33 +1,33 @@
 # Channel insights (auto-generated, overwritten each run)
-Updated: 2026-12-31 04:42 UTC | Previous snapshot 12-30 22:42 (6 h gap); 71 snapshots in history, 102 rows per snapshot. Windsor YouTube API quota exhausted again (resets midnight PT): avg view %, subs and traffic columns carried forward; comparisons below are from the last full run, re-checked only for views.
-Channel: 102 videos (86 Shorts, 16 long), 13,347 lifetime views (+18 in 6 h, +85 in 24 h, down from +107). Subscribers 20 (last known). No new videos (uploads blocked by Speko credit under the floor, see status.md). Daily views keep decaying with no uploads.
-Traffic (last known, 30 d): Shorts feed 72%, search 19%, subscribers 5%, channel page 2%, other 2%. Not refreshed this run (API quota).
+Updated: 2026-12-31 10:42 UTC | Previous snapshot 12-31 04:42 (6 h gap); 72 snapshots in history, 102 rows per snapshot. Windsor API worked this run: avg view %, subs and traffic are fresh.
+Channel: 102 videos (86 Shorts, 16 long), 13,357 lifetime views (+10 in 6 h, +78 in 24 h, down from +85). Subscribers 20, flat since Dec 11 (no net gain in 20 days). No new video for 64 h (uploads blocked by Speko credit under the floor, see status.md). Daily views keep decaying with no uploads.
+Traffic (30 d, 13.1k views): Shorts feed 71.5%, search 19.2%, subscribers 4.5%, channel page 2.0%, other pages 1.3%, related 1.1%. Search is real: viewers also arrive from "How X works" style queries.
 
 ## Movement
-- Best mover (24 h): Pothole +9, $700 Tune GTI +9, Hybrid SUV 1,035 Miles +9; nothing above 10 views/day. Pothole still leads in views/day.
-- No sudden jumps this run (still true); all movers under 20 views/day. Earlier take-offs (400+ views): Oil 885, Airbag 555, Clutch 477, Pothole 477, Rod 418. Common thread: everyday-driver consequence or myth in plain words, verdict in the first seconds.
+- Best mover (24 h): $700 Tune GTI +9, Hybrid SUV 1,035 Miles +8, Pothole +7. Nothing above 10 views/day, no take-off this run.
+- Earlier take-offs (400+ views): Oil 885, Airbag 555, Clutch 477, Pothole 479 (91 h), Rod 418. Common thread: everyday-driver consequence or myth in plain words, verdict in the first seconds.
 
 ## Top 5 by views (age h)
-1. Engine Layouts Explained (long) 1,301 (493)  2. Oil NEVER Change 885 (231)  3. Manual Transmission Explained 695 (492)  4. Airbag No Crash 555 (423)  5. Clutch 477 (433)
+1. Engine Layouts Explained (long) 1,301 (511)  2. Oil NEVER Change 885 (249)  3. Manual Transmission Explained 695 (510)  4. Airbag No Crash 555 (441)  5. Pothole 479 (91)
 ## Top 5 by views/day (age >= 24 h)
-1. Pothole 157 (73 h)  2. Oil 92 (231 h)  3. $700 Tune GTI 69 (70 h)  4. Warm-Up Myth 69 (111 h)  5. Engine Layouts Explained (long) 63 (493 h)
+1. Pothole 127 (91 h)  2. Oil 85 (249 h)  3. Engine Layouts Explained 61 (511 h)  4. Warm-Up Myth 59 (129 h)  5. $700 Tune GTI 57 (88 h)
 
 ## Comparisons (age >= 24 h, n=102; medians; under 5 per group or under ~100 views per video = noise)
-- Age curve (median views at ~6/24/72 h): Shorts 18.5 / 37.5 / 63 (n=46/82/84); long 2 / 9 / 18.5 (n=15/15/16). Shorts earn mostly in day one; long-form creeps.
-- Format: Shorts median 66 (n=86) vs long 31.5 (n=16); means similar (129 vs 136, outlier-driven). Shorts win for a typical video: medium-high confidence. Likes/views 1.6% vs 1.9%, comments/views 0.11% vs 0.28% (tiny counts, weak). Avg view %: Shorts median 64 (loops), long 37 (not comparable).
-- Kind (Shorts): explainer n=57 median 66; mod-advice n=10 median 114; build n=13 median 43; comparison n=5 median 38; listicle n=1 (noise). Mod-advice ahead but n=10: low-medium confidence; build and comparison behind: medium. Long: explainer n=11 median 34, build n=3 median 30 (noise).
-- Title (Shorts): "What Happens/If" n=8 median 149 (best, wide spread); "Do/Is" n=5 median 166 and ranked-list n=3 median 151 (noise); "A or B / vs" n=15 median 69; "Can" n=20 median 64; "Why" n=8 median 54; "How" n=10 median 38; cost-of-X n=6 median 40. What-Happens best, How/Why/cost weakest: medium confidence.
-- Length (Shorts): up to 35 s n=62 median 66; 36-45 s n=17 median 44; 46-60 s n=7 median 98 (noise). No reliable length effect.
+- Age curve (median views at ~6/24/72 h, snapshot-rounded): Shorts 12 / 37.5 / 61.5 (n=75/76/74); long 2 / 9.5 / 22 (n=15/14/13). Shorts earn mostly on day one; long-form creeps.
+- Format: Shorts median 66 (n=86) vs long 31.5 (n=16); means similar (130 vs 136, outlier-driven). Shorts win for a typical video: medium-high confidence. Likes/views 1.6% vs 1.9%, comments/views 0.11% vs 0.27% (tiny counts, weak).
+- Kind (Shorts): explainer n=57 median 66; mod-advice n=10 median 114; build n=13 median 44; comparison n=5 median 39; listicle n=1 (noise). Mod-advice ahead but n=10: low-medium confidence; build and comparison behind: medium. Long: explainer n=11 median 34, build n=3 median 30 (noise).
+- Title (Shorts): "What Happens/If" n=8 median 150 (best, wide spread, mean 268); "Do/Is" n=5 median 169 (noise); "Can" n=20 median 64; "Why" n=8 median 54; "How" n=10 median 38; vs/list/cost mix n=35 median 71. What-Happens best, How/Why weakest: medium confidence.
+- Length (Shorts): up to 35 s n=62 median 66; 36-45 s n=17 median 44; 46+ s n=7 median 98 (noise). No reliable length effect.
 - Hour published (UTC), Shorts: 00-05 n=35 median 103; 12-17 n=17 median 112; 18-23 n=33 median 26 (medium-high confidence, partly topic-confounded); 06-11 n=1 noise.
-- Avg view % (Shorts): 50-70% n=36 median 97 views; 70%+ n=31 median 62; under 50% n=17 median 34. Under 50% marks a weak Short; above 70% does not mean more reach.
-- Subs per 1,000 views: Shorts 1.1 (12 subs), long 3.2 (7). Only Manual Transmission (6) and Engine Layouts (4) stand out; take-off myth Shorts earn 0.
-- Car featured: GTI n=11 median 98, Mustang n=12 64, BMW n=5 38, Accord n=3 (noise), Boxster n=2 (noise), Ferrari n=2 (noise); no-car topics n=63 median 58. No car effect on its own (topic-confounded).
-- Last 10 Shorts median 131 vs previous 10 median 66: rising on the What-Happens/myth mix.
+- Avg view % (Shorts): 50-70% n=37 median 96 views; 70%+ n=31 median 62; under 50% n=18 median 36. Under 50% marks a weak Short; above 70% does not mean more reach.
+- Subs per 1,000 views: Shorts 1.1 (12 subs), long 3.2 (7). Only the "Explained" videos earn subs (Manual Transmission 6, Engine Layouts 4); mod-advice, build and What-Happens Shorts: 0 subs.
+- Car featured (Shorts): Mustang n=9 median 169, GTI n=10 median 105, BMW n=4 and Accord n=3 (noise), Boxster n=2 and Ferrari n=2 (noise); no-car topics n=55 median 60. Mustang/GTI lead but topic-confounded (low-medium).
+- Last 10 Shorts median 132.5 vs previous 10 median 66: rising on the What-Happens/myth mix.
 
 ## Do more of
-- Consequence, myth and symptom hooks ("What Happens If/When ...", "Do You Really Need ...?", "Why Does My Car <symptom>?") on things every driver meets; verdict in 3 s.
-- Priced mod advice on common cars (GTI mods ranked, Cold Air Intakes, Old Accord $1,000): mod-advice median 114; keep it a question a buyer asks.
-- Broad "<System> Explained" videos are the only subscriber source; pair take-off Shorts with one so viewers have somewhere to go.
+- Consequence, myth and symptom hooks ("What Happens If/When ...", "Do You Really Need ...?") on things every driver meets; verdict in 3 s.
+- Priced mod advice on common cars (Mustang GT and GTI mods ranked, Cold Air Intakes, Old Accord $1,000): mod-advice median 114; keep it a question a buyer asks.
+- Broad "<System> Explained" videos are the only subscriber source and get search traffic; pair take-off Shorts with one so viewers have somewhere to go.
 
 ## Stop or change
 - Long-form builds and Giant Killer builds (median 24 h views ~9); niche supercar-on-paper Shorts and cheap-Accord A-or-B.
