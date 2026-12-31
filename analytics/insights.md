@@ -1,10 +1,10 @@
 # Channel insights (auto-generated, overwritten each run)
-Updated: 2026-12-31 10:42 UTC | Previous snapshot 12-31 04:42 (6 h gap); 72 snapshots in history, 102 rows per snapshot. Windsor API worked this run: avg view %, subs and traffic are fresh.
-Channel: 102 videos (86 Shorts, 16 long), 13,357 lifetime views (+10 in 6 h, +78 in 24 h, down from +85). Subscribers 20, flat since Dec 11 (no net gain in 20 days). No new video for 64 h (uploads blocked by Speko credit under the floor, see status.md). Daily views keep decaying with no uploads.
-Traffic (30 d, 13.1k views): Shorts feed 71.5%, search 19.2%, subscribers 4.5%, channel page 2.0%, other pages 1.3%, related 1.1%. Search is real: viewers also arrive from "How X works" style queries.
+Updated: 2026-12-31 16:42 UTC | Previous snapshot 12-31 10:42 (about 2 h gap); 73 snapshots in history, 102 rows per snapshot. Windsor API worked this run; per-video analytics fresh, traffic cache ~6 h old.
+Channel: 102 videos (86 Shorts, 16 long), 13,367 lifetime views (+10 since last snapshot, +58 in 24 h, still decaying). Subscribers 20, flat since Dec 11. No new video since Dec 28 18:53 UTC (uploads gated by Speko credit, see status.md).
+Traffic (Dec, 13.1k views): Shorts feed 71.6%, search 19.3%, subscribers 4.5%, channel page 2.0%, other pages 1.3%, related 1.1%. Search is real: viewers also arrive from "How X works" style queries.
 
 ## Movement
-- Best mover (24 h): $700 Tune GTI +9, Hybrid SUV 1,035 Miles +8, Pothole +7. Nothing above 10 views/day, no take-off this run.
+- Best mover (24 h): Pothole +7, 4 GTI Mods Ranked +7, Warped Rotors +4. Nothing above 10 views/day, no take-off this run.
 - Earlier take-offs (400+ views): Oil 885, Airbag 555, Clutch 477, Pothole 479 (91 h), Rod 418. Common thread: everyday-driver consequence or myth in plain words, verdict in the first seconds.
 
 ## Top 5 by views (age h)
