@@ -1,16 +1,16 @@
 # Channel insights (auto-generated, overwritten each run)
-Updated: 2027-01-01 04:42 UTC | Previous snapshot 12-31 22:42 (6 h gap); 75 snapshots in history, 102 rows each. Windsor YouTube API quota was exhausted this run: lifetime counters are fresh, but avg view %, subs and traffic are carried over from the 12-31 22:42 run (through Dec 29).
-Channel: 102 videos (86 Shorts, 16 long), 13,380 lifetime views (+6 since last snapshot, +65 in 24 h, decaying). Subscribers 20, flat since Dec 11 (Dec: +23 gained, -3 lost). No new video since Dec 28 18:53 UTC (uploads gated by Speko credit, see status.md); daily channel views fell 637 (Dec 24) to 149 (Dec 29) as nothing new feeds the Shorts shelf.
-Traffic (Dec, 13.3k views): Shorts feed 71.2%, search 19.6%, subscribers 4.5%, channel page 2.0%, other pages 1.3%, related 1.1%. Search is real: "How X works" style queries.
+Updated: 2027-01-01 10:42 UTC | Previous snapshot 04:42 (6 h gap); 76 snapshots in history, 102 rows each. Windsor data is served from cache (plan has no on-demand refresh), so counters can lag; avg view % and subs are fresh through Dec 29.
+Channel: 102 videos (86 Shorts, 16 long), 13,395 lifetime views (+15 since last snapshot, +38 in 24 h, decaying). Subscribers 20, flat since Dec 12 (Dec: +23 gained, -3 lost). No new video since Dec 28 18:53 UTC (uploads gated by Speko credit, see status.md); daily channel views fell 637 (Dec 24) to 149 (Dec 29) as nothing new feeds the Shorts shelf.
+Traffic (Dec 2-Jan 1, 13.3k views): Shorts feed 71.2%, search 19.6%, subscribers 4.5%, channel page 2.0%, other pages 1.3%, related 1.1%. Search is real: "How X works" style queries.
 
 ## Movement
-- Best mover since last snapshot: Pothole +3, 4 GTI Mods Ranked +2, GTI Mk7 Mods Order +1 (all tiny, total +6 in 6 h). No take-off this run; channel is idle with no uploads since Dec 28.
+- Best mover since last snapshot: Pothole +3, then +2 each for four videos (total +15 in 6 h). No take-off this run; channel is idle with no uploads since Dec 28.
 - Earlier take-offs (400+ views): Oil 885, Airbag 555, Clutch 477, Pothole 483, Rod 418. Common thread: everyday-driver consequence or myth in plain words, verdict in the first seconds.
 
 ## Top 5 by views (age h)
-1. Engine Layouts Explained (long) 1,301 (523)  2. Oil NEVER Change 885 (261)  3. Manual Transmission Explained 695 (522)  4. Airbag No Crash 555 (453)  5. Pothole 483 (103)
+1. Engine Layouts Explained (long) 1,302 (535 h)  2. Oil NEVER Change 885 (273)  3. Manual Transmission Explained 695 (534)  4. Airbag No Crash 555 (465)  5. Pothole 488 (115)
 ## Top 5 by views/day (age >= 24 h)
-1. Pothole 113 (103 h)  2. Oil 81 (261 h)  3. Engine Layouts Explained 60 (523 h)  4. Warm-Up Myth 54 (141 h)  5. $8K BMW or $30K Mustang A/B 53 (213 h)
+1. Pothole 102 (115 h)  2. Oil 78 (273 h)  3. Engine Layouts Explained 58 (535 h)  4. $8K BMW or $30K Mustang GT A/B 50 (225 h)  5. Warm-Up Myth 50 (153 h)
 
 ## Comparisons (age >= 24 h, n=102; medians; under 5 per group or under ~100 views per video = noise)
 - Age curve (median views at ~6/24/72 h): Shorts 12 / 36 / 62 (n=75/79/81); long 2 / 9 / 18.5 (n=15/15/14). Shorts earn mostly on day one; long-form creeps.
