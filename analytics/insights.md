@@ -1,21 +1,21 @@
 # Channel insights (auto-generated, overwritten each run)
-Updated: 2027-01-01 10:42 UTC | Previous snapshot 04:42 (6 h gap); 76 snapshots in history, 102 rows each. Windsor data is served from cache (plan has no on-demand refresh), so counters can lag; avg view % and subs are fresh through Dec 29.
-Channel: 102 videos (86 Shorts, 16 long), 13,395 lifetime views (+15 since last snapshot, +38 in 24 h, decaying). Subscribers 20, flat since Dec 12 (Dec: +23 gained, -3 lost). No new video since Dec 28 18:53 UTC (uploads gated by Speko credit, see status.md); daily channel views fell 637 (Dec 24) to 149 (Dec 29) as nothing new feeds the Shorts shelf.
+Updated: 2027-01-01 16:42 UTC | Previous snapshot 10:42 (6 h gap); 77 snapshots in history, 102 rows each. Windsor data is served from cache (plan has no on-demand refresh), so counters can lag; avg view % and subs are fresh through Dec 29.
+Channel: 102 videos (86 Shorts, 16 long), 13,403 lifetime views (+8 since last snapshot, +36 in 24 h, decaying). Subscribers 20, flat since Dec 12 (Dec: +23 gained, -3 lost). No new video since Dec 28 18:53 UTC (4+ days) (uploads gated by Speko credit, see status.md); daily channel views fell 637 (Dec 24) to 149 (Dec 29) as nothing new feeds the Shorts shelf.
 Traffic (Dec 2-Jan 1, 13.3k views): Shorts feed 71.2%, search 19.6%, subscribers 4.5%, channel page 2.0%, other pages 1.3%, related 1.1%. Search is real: "How X works" style queries.
 
 ## Movement
-- Best mover since last snapshot: Pothole +3, then +2 each for four videos (total +15 in 6 h). No take-off this run; channel is idle with no uploads since Dec 28.
+- Best mover since last snapshot: Oil NEVER Change +3, then Accord A-or-B and $1,000 Accord mods +2 each (total +8 in 6 h). No take-off this run; channel is idle with no uploads since Dec 28.
 - Earlier take-offs (400+ views): Oil 885, Airbag 555, Clutch 477, Pothole 483, Rod 418. Common thread: everyday-driver consequence or myth in plain words, verdict in the first seconds.
 
 ## Top 5 by views (age h)
-1. Engine Layouts Explained (long) 1,302 (535 h)  2. Oil NEVER Change 885 (273)  3. Manual Transmission Explained 695 (534)  4. Airbag No Crash 555 (465)  5. Pothole 488 (115)
+1. Engine Layouts Explained (long) 1,302 (541 h)  2. Oil NEVER Change 888 (279)  3. Manual Transmission Explained 695 (540)  4. Airbag No Crash 555 (471)  5. Pothole 488 (121)
 ## Top 5 by views/day (age >= 24 h)
-1. Pothole 102 (115 h)  2. Oil 78 (273 h)  3. Engine Layouts Explained 58 (535 h)  4. $8K BMW or $30K Mustang GT A/B 50 (225 h)  5. Warm-Up Myth 50 (153 h)
+1. Pothole 97 (121 h)  2. Oil 76 (279 h)  3. Engine Layouts Explained 58 (541 h)  4. $8K BMW or $30K Mustang GT A/B 49 (231 h)  5. Warm-Up Myth 48 (159 h)
 
 ## Comparisons (age >= 24 h, n=102; medians; under 5 per group or under ~100 views per video = noise)
-- Age curve (median views at ~6/24/72 h): Shorts 12 / 36 / 62 (n=75/79/81); long 2 / 9 / 18.5 (n=15/15/14). Shorts earn mostly on day one; long-form creeps.
+- Age curve (median views at ~6/24/72 h): Shorts 18.5 / 37.5 / 63 (n=46/82/86); long 2 / 9 / 18.5 (n=15/15/16). Shorts earn mostly on day one; long-form creeps.
 - Format: Shorts median 66 (n=86) vs long 32 (n=16); means similar (130 vs 137, outlier-driven). Shorts win for a typical video: medium-high confidence. Likes/views Shorts 1.5%, long ~0%; comments near 0 for both (weak).
-- Kind (Shorts): explainer n=57 median 66; mod-advice n=10 median 114; build n=13 median 44; comparison n=5 median 39 (noise); listicle n=1 (noise). Mod-advice ahead but n=10: low-medium confidence; build behind: medium. Long: explainer n=11 median 34, build n=3 (noise).
+- Kind (Shorts): explainer n=57 median 66; mod-advice n=10 median 114; build n=13 median 44; comparison n=5 median 39 (noise); listicle n=1 (noise). Mod-advice ahead (median 114, n=10): low-medium confidence; build behind: medium. Long: explainer n=11 median 34, build n=3 (noise).
 - Title (Shorts): "What Happens/If" n=8 median 150 (mean 269, wide spread); "Do/Is" n=5 median 170 (noise); "Can" n=20 median 64; "Why" n=8 median 54; "How" n=10 median 38; vs/price n=16 median 82; other n=19 median 67. What-Happens best, How/Why weakest: medium confidence.
 - Length (Shorts): up to 35 s n=62 median 66; 36-45 s n=17 median 44; 46+ s n=7 median 98 (noise). No reliable length effect.
 - Hour published (UTC), Shorts: 00-05 n=35 median 103; 12-17 n=17 median 112; 18-23 n=33 median 26 (medium-high confidence, partly topic-confounded); 06-11 n=1 noise.
