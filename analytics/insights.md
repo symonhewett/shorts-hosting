@@ -1,10 +1,10 @@
 # Channel insights (auto-generated, overwritten each run)
-Updated: 2026-12-31 22:42 UTC | Previous snapshot 12-31 16:42 (6 h gap); 74 snapshots in history, 102 rows per snapshot. Windsor API worked; per-video analytics and traffic through Dec 29 (lag ~2 days).
-Channel: 102 videos (86 Shorts, 16 long), 13,374 lifetime views (+7 since last snapshot, +65 in 24 h, decaying). Subscribers 20, flat since Dec 11 (Dec: +23 gained, -3 lost). No new video since Dec 28 18:53 UTC (uploads gated by Speko credit, see status.md); daily channel views fell 637 (Dec 24) to 149 (Dec 29) as nothing new feeds the Shorts shelf.
+Updated: 2027-01-01 04:42 UTC | Previous snapshot 12-31 22:42 (6 h gap); 75 snapshots in history, 102 rows each. Windsor YouTube API quota was exhausted this run: lifetime counters are fresh, but avg view %, subs and traffic are carried over from the 12-31 22:42 run (through Dec 29).
+Channel: 102 videos (86 Shorts, 16 long), 13,380 lifetime views (+6 since last snapshot, +65 in 24 h, decaying). Subscribers 20, flat since Dec 11 (Dec: +23 gained, -3 lost). No new video since Dec 28 18:53 UTC (uploads gated by Speko credit, see status.md); daily channel views fell 637 (Dec 24) to 149 (Dec 29) as nothing new feeds the Shorts shelf.
 Traffic (Dec, 13.3k views): Shorts feed 71.2%, search 19.6%, subscribers 4.5%, channel page 2.0%, other pages 1.3%, related 1.1%. Search is real: "How X works" style queries.
 
 ## Movement
-- Best mover since last snapshot: Warped Rotors +2, Boxster vs Mustang +2 (all tiny). Best 24 h: Pothole +8, $700 Tune GTI +7, 4 GTI Mods Ranked +7. No take-off this run.
+- Best mover since last snapshot: Pothole +3, 4 GTI Mods Ranked +2, GTI Mk7 Mods Order +1 (all tiny, total +6 in 6 h). No take-off this run; channel is idle with no uploads since Dec 28.
 - Earlier take-offs (400+ views): Oil 885, Airbag 555, Clutch 477, Pothole 483, Rod 418. Common thread: everyday-driver consequence or myth in plain words, verdict in the first seconds.
 
 ## Top 5 by views (age h)
