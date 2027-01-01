@@ -135,3 +135,9 @@ Format: date | change | hypothesis | metric | baseline
 - BLOCKER: Speko balance $0.9978 (auto top-up off), under the $1.00 Shorts floor and $1.50 long-form floor. No uploads since 2026-12-28 18:53Z (about 40 h). Cause is credit, not a YouTube cap. Top-up needed; tuning is moot until then.
 - Evidence (insights 10:42Z): 102 videos, 13.3k views (+139 in 24 h), subs 20, Shorts feed 72% of views.
 - Idea to test next: after top-up, apply P-20261216-1 and P-20261214-1; close Shorts with a pointer to the matching Explained video.
+
+## 2027-01-01
+- NO LIVE CHANGE. update_trigger not attempted (refused every time since Dec 10; 6 proposals still PENDING: P-20261211-1/-2/-3, P-20261214-1/-2, P-20261216-1; none new). requests.md not extended (queue already large). No retitles.
+- BLOCKER: Speko balance $0.9978 (auto top-up off), under the $1.00 Shorts floor and $1.50 long-form floor. No uploads since 2026-12-28 18:53Z (about 4.7 days, about 23 Shorts and 9 long-form slots missed). Cause is credit, not a YouTube cap. Top-up (from $5) needed; tuning is moot until then.
+- Evidence (insights 10:42Z): 102 videos, 13.4k views, subs 20, daily channel views down from 637 (Dec 24) to ~149 (Dec 29) with no new uploads. Shorts feed 71% of views, search 20%.
+- Idea to test next: after top-up, apply P-20261216-1 and P-20261214-1; close Shorts with a pointer to the matching Explained video.
