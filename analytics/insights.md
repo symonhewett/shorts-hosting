@@ -1,10 +1,10 @@
 # Channel insights (auto-generated, overwritten each run)
-Updated: 2027-01-02 10:42 UTC | Previous snapshot 2027-01-02 04:42 (6 h gap); 80 snapshots in history, 102 rows each. Lifetime counters fresh (force refresh not on plan: cache); avg view % and subs are per-video pulls through ~Dec 30 (Windsor lag), so 19 subs by video vs 20 channel.
-Channel: 102 videos (86 Shorts, 16 long), 13,427 lifetime views (+13 since last snapshot, +32 in 24 h, flat/decaying). Subscribers 20, flat since Dec 12. No new video since Dec 28 18:53 UTC (5+ days; uploads gated by Speko credit, see status.md); nothing new is feeding the Shorts shelf.
+Updated: 2027-01-02 16:42 UTC | Previous snapshot 2027-01-02 10:42 (6 h gap); 81 snapshots in history, 102 rows each. Lifetime counters fresh; avg view % and subs are per-video pulls through ~Dec 30 (Windsor lag).
+Channel: 102 videos (86 Shorts, 16 long), 13,435 lifetime views (+8 since last snapshot, +32 in 24 h, flat/decaying). Subscribers 20, flat since Dec 12 (no gains Dec 24-30). No new video since Dec 28 18:53 UTC (5+ days; uploads gated by Speko credit, see status.md).
 Traffic (Dec 3-Jan 2, 13.4k views): Shorts feed 70.5%, search 19.9%, subscribers 4.5%, channel page 2.0%, other pages 1.3%, related 1.1%. Search is real: "How X works" style queries.
 
 ## Movement
-- Best mover since last snapshot: Pothole +4, 4 GTI Mods Ranked +3, Electric Car long +2 (total +13 in 6 h). Best in 24 h: Pothole +5, 4 GTI Mods +5, GTI Mk7 Mods long +4. No take-off; channel is idle with no uploads since Dec 28.
+- Best mover since last snapshot: Warm Up Your Car in Winter +2, $18K GTI vs McLaren +2 (total +8 in 6 h). Best in 24 h: 4 GTI Mods Ranked +6, Pothole +5, GTI Mk7 Mods long +3. No take-off; channel idle with no uploads since Dec 28.
 - Earlier take-offs (400+ views): Oil 885, Airbag 555, Clutch 477, Pothole 483, Rod 418. Common thread: everyday-driver consequence or myth in plain words, verdict in the first seconds.
 
 ## Top 5 by views (age h)
