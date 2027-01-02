@@ -1,10 +1,10 @@
 # Channel insights (auto-generated, overwritten each run)
-Updated: 2027-01-01 22:41 UTC | Previous snapshot 16:42 (6 h gap); 78 snapshots in history, 102 rows each. Windsor data is served from cache, so counters can lag; avg view % and subs are fresh through Dec 30.
-Channel: 102 videos (86 Shorts, 16 long), 13,410 lifetime views (+7 since last snapshot, +43 in 24 h, decaying). Subscribers 20, flat since Dec 12. No new video since Dec 28 18:53 UTC (4+ days; uploads gated by Speko credit, see status.md); daily channel views fell 641 (Dec 24) to 77 (Dec 30) as nothing new feeds the Shorts shelf.
+Updated: 2027-01-02 04:41 UTC | Previous snapshot 2027-01-01 22:41 (6 h gap); 79 snapshots in history, 102 rows each. Lifetime counters are fresh, but the Windsor YouTube API quota was used up this run, so avg view % and subs are carried forward from the last good pull (through Dec 30); traffic and channel-subscriber series were not refreshed. The comparisons below are unchanged.
+Channel: 102 videos (86 Shorts, 16 long), 13,414 lifetime views (+4 since last snapshot, +34 in 24 h, decaying). Subscribers 20 as of the last pull, flat since Dec 12. No new video since Dec 28 18:53 UTC (5+ days; uploads gated by Speko credit, see status.md); daily channel views were falling as nothing new feeds the Shorts shelf.
 Traffic (Dec 2-Jan 1, 13.4k views): Shorts feed 70.6%, search 19.9%, subscribers 4.5%, channel page 2.0%, other pages 1.3%, related 1.1%. Search is real: "How X works" style queries.
 
 ## Movement
-- Best mover since last snapshot: Golf GTI Mk7 Mods in the Right Order (long) +2, then Rod, $700 Tune, 4 GTI Mods Ranked +1 each (total +7 in 6 h). Best in 24 h: Pothole +6, $1,000 Accord mods +5. No take-off this run; channel is idle with no uploads since Dec 28.
+- Best mover since last snapshot: Pothole, 4 GTI Mods Ranked, Flat-Six Boxer and Mustang vs McLaren long +1 each (total +4 in 6 h). Best in 24 h: $1,000 Accord mods +5, then Rod, Pothole, Oil +3 each. No take-off this run; channel is idle with no uploads since Dec 28.
 - Earlier take-offs (400+ views): Oil 885, Airbag 555, Clutch 477, Pothole 483, Rod 418. Common thread: everyday-driver consequence or myth in plain words, verdict in the first seconds.
 
 ## Top 5 by views (age h)
